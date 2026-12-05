@@ -1,0 +1,290 @@
+<!doctype html>
+<html lang="uk">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Контакти — Мій сайт</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      rel="stylesheet"
+      href="https://fonts.googleapis.com/css2?family=Roboto:wght@400;500;700&amp;display=swap"
+    />
+    <link
+      rel="stylesheet"
+      href="https://cdn.jsdelivr.net/npm/modern-normalize@3.0.1/modern-normalize.min.css"
+    />
+    <link rel="stylesheet" href="../css/style.css" />
+  </head>
+  <body class="page">
+    <header class="header">
+      <div class="container header__inner">
+        <a class="logo" href="../index.html">Мій сайт</a>
+        <nav class="nav" aria-label="Головне меню">
+          <ul class="nav__list">
+            <li class="nav__item"><a class="nav__link" href="../index.html">Головна</a></li>
+            <li class="nav__item"><a class="nav__link" href="about.html">Про нас</a></li>
+            <li class="nav__item"><a class="nav__link" href="articles.html">Статті</a></li>
+            <li class="nav__item"><a class="nav__link" href="gallery.html">Галерея</a></li>
+            <li class="nav__item">
+              <a class="nav__link nav__link--active" href="contacts.html" aria-current="page">
+                Контакти
+              </a>
+            </li>
+            <li class="nav__item"><a class="nav__link" href="anchors.html">Якорі</a></li>
+          </ul>
+        </nav>
+      </div>
+    </header>
+    <main class="main">
+      <div class="container">
+        <div class="page-head">
+          <h1 class="page-head__title">Контакти</h1>
+          <p class="page-head__lead">Заповніть форму, щоб зв'язатися з нами.</p>
+        </div>
+
+        <form class="form" action="#" method="post" enctype="multipart/form-data">
+          <fieldset class="form__group">
+            <legend class="form__legend">Особисті дані</legend>
+            <div class="form__grid">
+              <div class="form__row">
+                <label class="form__label" for="first-name">Ім'я</label>
+                <input
+                  class="form__input"
+                  type="text"
+                  id="first-name"
+                  name="first_name"
+                  placeholder="Ваше ім&#39;я"
+                  required
+                  maxlength="50"
+                />
+              </div>
+              <div class="form__row">
+                <label class="form__label" for="last-name">Прізвище</label>
+                <input
+                  class="form__input"
+                  type="text"
+                  id="last-name"
+                  name="last_name"
+                  placeholder="Ваше прізвище"
+                  required
+                  maxlength="50"
+                />
+              </div>
+              <div class="form__row">
+                <label class="form__label" for="birth-date">Дата народження</label>
+                <input class="form__input" type="date" id="birth-date" name="birth_date" />
+              </div>
+              <div class="form__row">
+                <label class="form__label" for="age">Вік</label>
+                <input class="form__input" type="number" id="age" name="age" min="1" max="120" />
+              </div>
+            </div>
+          </fieldset>
+
+          <fieldset class="form__group">
+            <legend class="form__legend">Контактна інформація</legend>
+            <div class="form__grid">
+              <div class="form__row">
+                <label class="form__label" for="email">Email</label>
+                <input
+                  class="form__input"
+                  type="email"
+                  id="email"
+                  name="email"
+                  placeholder="example@email.com"
+                  required
+                />
+              </div>
+              <div class="form__row">
+                <label class="form__label" for="phone">Телефон</label>
+                <input
+                  class="form__input"
+                  type="tel"
+                  id="phone"
+                  name="phone"
+                  placeholder="+380 XX XXX XX XX"
+                />
+              </div>
+              <div class="form__row">
+                <label class="form__label" for="website">Веб-сайт</label>
+                <input
+                  class="form__input"
+                  type="url"
+                  id="website"
+                  name="website"
+                  placeholder="https://example.com"
+                />
+              </div>
+              <div class="form__row">
+                <label class="form__label" for="password">Пароль</label>
+                <input
+                  class="form__input"
+                  type="password"
+                  id="password"
+                  name="password"
+                  minlength="8"
+                />
+              </div>
+            </div>
+          </fieldset>
+
+          <fieldset class="form__group">
+            <legend class="form__legend">Тип звернення</legend>
+            <div class="form__row">
+              <p class="form__label">Тема звернення</p>
+              <div class="form__options">
+                <label class="form__check">
+                  <input class="form__control" type="radio" name="topic" value="general" checked />
+                  Загальне питання
+                </label>
+                <label class="form__check">
+                  <input class="form__control" type="radio" name="topic" value="support" />
+                  Технічна підтримка
+                </label>
+                <label class="form__check">
+                  <input class="form__control" type="radio" name="topic" value="other" />
+                  Інше
+                </label>
+              </div>
+            </div>
+            <div class="form__grid">
+              <div class="form__row">
+                <label class="form__label" for="priority">Пріоритет</label>
+                <select class="form__input form__select" id="priority" name="priority">
+                  <option value="">— Оберіть —</option>
+                  <optgroup label="Звичайний">
+                    <option value="low">Низький</option>
+                    <option value="medium" selected>Середній</option>
+                  </optgroup>
+                  <optgroup label="Терміновий">
+                    <option value="high">Високий</option>
+                    <option value="critical">Критичний</option>
+                  </optgroup>
+                </select>
+              </div>
+              <div class="form__row">
+                <label class="form__label" for="country">Країна</label>
+                <select class="form__input form__select" id="country" name="country">
+                  <option value="">— Оберіть —</option>
+                  <option value="ua" selected>Україна</option>
+                  <option value="pl">Польща</option>
+                  <option value="de">Німеччина</option>
+                  <option value="us">США</option>
+                </select>
+              </div>
+            </div>
+          </fieldset>
+
+          <fieldset class="form__group">
+            <legend class="form__legend">Повідомлення</legend>
+            <div class="form__row">
+              <label class="form__label" for="message">Текст повідомлення</label>
+              <textarea
+                class="form__input form__textarea"
+                id="message"
+                name="message"
+                rows="5"
+                placeholder="Ваше повідомлення..."
+                required
+              ></textarea>
+            </div>
+            <div class="form__row">
+              <label class="form__label" for="satisfaction">Ваша оцінка сайту (1–10)</label>
+              <div class="form__range-row">
+                <input
+                  class="form__range"
+                  type="range"
+                  id="satisfaction"
+                  name="satisfaction"
+                  min="1"
+                  max="10"
+                  value="5"
+                  oninput="this.form.elements.satisfaction_value.value = this.value"
+                />
+                <output class="form__output" name="satisfaction_value" for="satisfaction">5</output>
+              </div>
+            </div>
+            <div class="form__row">
+              <label class="form__label" for="attachment">Прикріпити файл</label>
+              <input
+                class="form__file"
+                type="file"
+                id="attachment"
+                name="attachment"
+                accept=".pdf,.jpg,.png"
+              />
+            </div>
+          </fieldset>
+
+          <fieldset class="form__group">
+            <legend class="form__legend">Погодження</legend>
+            <div class="form__row">
+              <p class="form__label">Як з вами зв'язатися?</p>
+              <div class="form__options">
+                <label class="form__check">
+                  <input
+                    class="form__control"
+                    type="checkbox"
+                    name="contact_method"
+                    value="email"
+                    checked
+                  />
+                  Email
+                </label>
+                <label class="form__check">
+                  <input
+                    class="form__control"
+                    type="checkbox"
+                    name="contact_method"
+                    value="phone"
+                  />
+                  Телефон
+                </label>
+                <label class="form__check">
+                  <input
+                    class="form__control"
+                    type="checkbox"
+                    name="contact_method"
+                    value="messenger"
+                  />
+                  Месенджер
+                </label>
+              </div>
+            </div>
+            <div class="form__options">
+              <label class="form__check">
+                <input class="form__control" type="checkbox" name="agree" value="yes" required />
+                Погоджуюся з політикою конфіденційності
+              </label>
+              <label class="form__check">
+                <input class="form__control" type="checkbox" name="subscribe" value="yes" />
+                Підписатися на розсилку
+              </label>
+            </div>
+          </fieldset>
+
+          <div class="form__actions">
+            <button class="button button--primary" type="submit">Надіслати</button>
+            <button class="button button--secondary" type="reset">Очистити</button>
+          </div>
+        </form>
+      </div>
+    </main>
+
+    <footer class="footer">
+      <div class="container footer__inner">
+        <div class="footer__about">
+          <p class="footer__title">Мій сайт</p>
+          <p class="footer__text">Навчальний проєкт з HTML та CSS.</p>
+        </div>
+        <ul class="footer__links">
+          <li><a class="footer__link" href="about.html">Про нас</a></li>
+          <li><a class="footer__link" href="gallery.html">Галерея</a></li>
+          <li><a class="footer__link" href="contacts.html">Контакти</a></li>
+        </ul>
+        <p class="footer__copyright">&copy; 2026 Мій сайт</p>
+      </div>
+    </footer>
+  </body>
+</html>

@@ -1,0 +1,137 @@
+<!doctype html>
+<html lang="uk">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Статті — Мій сайт</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      rel="stylesheet"
+      href="https://fonts.googleapis.com/css2?family=Roboto:wght@400;500;700&amp;display=swap"
+    />
+    <link
+      rel="stylesheet"
+      href="https://cdn.jsdelivr.net/npm/modern-normalize@3.0.1/modern-normalize.min.css"
+    />
+    <link rel="stylesheet" href="../css/style.css" />
+  </head>
+  <body class="page">
+    <header class="header">
+      <div class="container header__inner">
+        <a class="logo" href="../index.html">Мій сайт</a>
+        <nav class="nav" aria-label="Головне меню">
+          <ul class="nav__list">
+            <li class="nav__item"><a class="nav__link" href="../index.html">Головна</a></li>
+            <li class="nav__item"><a class="nav__link" href="about.html">Про нас</a></li>
+            <li class="nav__item">
+              <a class="nav__link nav__link--active" href="articles.html" aria-current="page">
+                Статті
+              </a>
+            </li>
+            <li class="nav__item"><a class="nav__link" href="gallery.html">Галерея</a></li>
+            <li class="nav__item"><a class="nav__link" href="contacts.html">Контакти</a></li>
+            <li class="nav__item"><a class="nav__link" href="anchors.html">Якорі</a></li>
+          </ul>
+        </nav>
+      </div>
+    </header>
+    <main class="main">
+      <div class="container">
+        <div class="page-head">
+          <h1 class="page-head__title">Статті</h1>
+          <p class="page-head__lead">Нотатки про основи HTML.</p>
+        </div>
+
+        <div class="articles">
+          <article class="article">
+            <h2 class="article__title">Що таке HTML?</h2>
+            <p class="article__date"><time datetime="2024-01-15">15 січня 2024</time></p>
+            <p class="text">
+              <abbr title="HyperText Markup Language">HTML</abbr>
+              — мова розмітки гіпертексту, основа кожної веб-сторінки.
+            </p>
+            <p class="text">
+              Кожен документ починається з
+              <code class="code">&lt;!DOCTYPE html&gt;</code>
+              .
+            </p>
+          </article>
+
+          <article class="article">
+            <h2 class="article__title">Семантичні теги HTML5</h2>
+            <p class="article__date"><time datetime="2024-01-22">22 січня 2024</time></p>
+            <p class="text">HTML5 додав теги для опису структури сторінки:</p>
+            <div class="table-wrap">
+              <table class="table">
+                <thead>
+                  <tr>
+                    <th class="table__head">Тег</th>
+                    <th class="table__head">Призначення</th>
+                  </tr>
+                </thead>
+                <tbody>
+                  <tr>
+                    <td class="table__cell"><code class="code">&lt;header&gt;</code></td>
+                    <td class="table__cell">Заголовок сторінки</td>
+                  </tr>
+                  <tr>
+                    <td class="table__cell"><code class="code">&lt;nav&gt;</code></td>
+                    <td class="table__cell">Навігаційне меню</td>
+                  </tr>
+                  <tr>
+                    <td class="table__cell"><code class="code">&lt;main&gt;</code></td>
+                    <td class="table__cell">Основний вміст</td>
+                  </tr>
+                  <tr>
+                    <td class="table__cell"><code class="code">&lt;article&gt;</code></td>
+                    <td class="table__cell">Стаття або запис</td>
+                  </tr>
+                  <tr>
+                    <td class="table__cell"><code class="code">&lt;footer&gt;</code></td>
+                    <td class="table__cell">Підвал сторінки</td>
+                  </tr>
+                </tbody>
+              </table>
+            </div>
+          </article>
+
+          <article class="article">
+            <h2 class="article__title">Валідний HTML</h2>
+            <p class="article__date"><time datetime="2024-02-01">1 лютого 2024</time></p>
+            <p class="text">
+              Перевірити HTML можна на
+              <a
+                class="link"
+                href="https://validator.w3.org"
+                target="_blank"
+                rel="noopener noreferrer"
+              >
+                validator.w3.org
+              </a>
+              .
+            </p>
+            <blockquote class="quote">
+              Валідний код — це код, що відповідає стандартам W3C.
+            </blockquote>
+          </article>
+        </div>
+      </div>
+    </main>
+
+    <footer class="footer">
+      <div class="container footer__inner">
+        <div class="footer__about">
+          <p class="footer__title">Мій сайт</p>
+          <p class="footer__text">Навчальний проєкт з HTML та CSS.</p>
+        </div>
+        <ul class="footer__links">
+          <li><a class="footer__link" href="about.html">Про нас</a></li>
+          <li><a class="footer__link" href="gallery.html">Галерея</a></li>
+          <li><a class="footer__link" href="contacts.html">Контакти</a></li>
+        </ul>
+        <p class="footer__copyright">&copy; 2026 Мій сайт</p>
+      </div>
+    </footer>
+  </body>
+</html>

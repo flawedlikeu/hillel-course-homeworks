@@ -1,0 +1,186 @@
+<!doctype html>
+<html lang="uk">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Галерея — Мій сайт</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      rel="stylesheet"
+      href="https://fonts.googleapis.com/css2?family=Roboto:wght@400;500;700&amp;display=swap"
+    />
+    <link
+      rel="stylesheet"
+      href="https://cdn.jsdelivr.net/npm/modern-normalize@3.0.1/modern-normalize.min.css"
+    />
+    <link rel="stylesheet" href="../css/style.css" />
+  </head>
+  <body class="page">
+    <header class="header">
+      <div class="container header__inner">
+        <a class="logo" href="../index.html">Мій сайт</a>
+        <nav class="nav" aria-label="Головне меню">
+          <ul class="nav__list">
+            <li class="nav__item"><a class="nav__link" href="../index.html">Головна</a></li>
+            <li class="nav__item"><a class="nav__link" href="about.html">Про нас</a></li>
+            <li class="nav__item"><a class="nav__link" href="articles.html">Статті</a></li>
+            <li class="nav__item">
+              <a class="nav__link nav__link--active" href="gallery.html" aria-current="page">
+                Галерея
+              </a>
+            </li>
+            <li class="nav__item"><a class="nav__link" href="contacts.html">Контакти</a></li>
+            <li class="nav__item"><a class="nav__link" href="anchors.html">Якорі</a></li>
+          </ul>
+        </nav>
+      </div>
+    </header>
+    <main class="main">
+      <div class="container">
+        <div class="page-head">
+          <h1 class="page-head__title">Галерея</h1>
+          <p class="page-head__lead">Натисніть на зображення, щоб відкрити його у новій вкладці.</p>
+        </div>
+
+        <ul class="gallery">
+          <li class="gallery__item">
+            <figure class="gallery__figure">
+              <a
+                class="gallery__link"
+                href="../images/photo1.jpg"
+                target="_blank"
+                rel="noopener noreferrer"
+              >
+                <img
+                  class="gallery__img"
+                  src="../images/photo1.jpg"
+                  alt="Море"
+                  width="736"
+                  height="1104"
+                  loading="lazy"
+                />
+              </a>
+              <figcaption class="gallery__caption">Море</figcaption>
+            </figure>
+          </li>
+          <li class="gallery__item">
+            <figure class="gallery__figure">
+              <a
+                class="gallery__link"
+                href="../images/photo2.jpg"
+                target="_blank"
+                rel="noopener noreferrer"
+              >
+                <img
+                  class="gallery__img"
+                  src="../images/photo2.jpg"
+                  alt="Ліс"
+                  width="607"
+                  height="1136"
+                  loading="lazy"
+                />
+              </a>
+              <figcaption class="gallery__caption">Ліс</figcaption>
+            </figure>
+          </li>
+          <li class="gallery__item">
+            <figure class="gallery__figure">
+              <a
+                class="gallery__link"
+                href="../images/photo3.jpg"
+                target="_blank"
+                rel="noopener noreferrer"
+              >
+                <img
+                  class="gallery__img"
+                  src="../images/photo3.jpg"
+                  alt="Пустеля"
+                  width="736"
+                  height="920"
+                  loading="lazy"
+                />
+              </a>
+              <figcaption class="gallery__caption">Пустеля</figcaption>
+            </figure>
+          </li>
+          <li class="gallery__item">
+            <figure class="gallery__figure">
+              <a
+                class="gallery__link"
+                href="../images/photo4.jpg"
+                target="_blank"
+                rel="noopener noreferrer"
+              >
+                <img
+                  class="gallery__img"
+                  src="../images/photo4.jpg"
+                  alt="Гори"
+                  width="736"
+                  height="1104"
+                  loading="lazy"
+                />
+              </a>
+              <figcaption class="gallery__caption">Гори</figcaption>
+            </figure>
+          </li>
+          <li class="gallery__item">
+            <figure class="gallery__figure">
+              <a
+                class="gallery__link"
+                href="../images/photo5.jpg"
+                target="_blank"
+                rel="noopener noreferrer"
+              >
+                <img
+                  class="gallery__img"
+                  src="../images/photo5.jpg"
+                  alt="Місто"
+                  width="559"
+                  height="848"
+                  loading="lazy"
+                />
+              </a>
+              <figcaption class="gallery__caption">Місто</figcaption>
+            </figure>
+          </li>
+          <li class="gallery__item">
+            <figure class="gallery__figure">
+              <a
+                class="gallery__link"
+                href="../images/photo6.jpg"
+                target="_blank"
+                rel="noopener noreferrer"
+              >
+                <img
+                  class="gallery__img"
+                  src="../images/photo6.jpg"
+                  alt="Річка"
+                  width="425"
+                  height="640"
+                  loading="lazy"
+                />
+              </a>
+              <figcaption class="gallery__caption">Річка</figcaption>
+            </figure>
+          </li>
+        </ul>
+      </div>
+    </main>
+
+    <footer class="footer">
+      <div class="container footer__inner">
+        <div class="footer__about">
+          <p class="footer__title">Мій сайт</p>
+          <p class="footer__text">Навчальний проєкт з HTML та CSS.</p>
+        </div>
+        <ul class="footer__links">
+          <li><a class="footer__link" href="about.html">Про нас</a></li>
+          <li><a class="footer__link" href="gallery.html">Галерея</a></li>
+          <li><a class="footer__link" href="contacts.html">Контакти</a></li>
+        </ul>
+        <p class="footer__copyright">&copy; 2026 Мій сайт</p>
+      </div>
+    </footer>
+  </body>
+</html>

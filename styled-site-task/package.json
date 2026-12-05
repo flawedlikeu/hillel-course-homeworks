@@ -1,0 +1,13 @@
+{
+  "name": "styled-site-task",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Multi-page HTML site from homework 2, styled with CSS",
+  "scripts": {
+    "format": "prettier --write .",
+    "format:check": "prettier --check ."
+  },
+  "devDependencies": {
+    "prettier": "^3.6.2"
+  }
+}

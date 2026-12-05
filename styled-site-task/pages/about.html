@@ -1,0 +1,90 @@
+<!doctype html>
+<html lang="uk">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Про нас — Мій сайт</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      rel="stylesheet"
+      href="https://fonts.googleapis.com/css2?family=Roboto:wght@400;500;700&amp;display=swap"
+    />
+    <link
+      rel="stylesheet"
+      href="https://cdn.jsdelivr.net/npm/modern-normalize@3.0.1/modern-normalize.min.css"
+    />
+    <link rel="stylesheet" href="../css/style.css" />
+  </head>
+  <body class="page">
+    <header class="header">
+      <div class="container header__inner">
+        <a class="logo" href="../index.html">Мій сайт</a>
+        <nav class="nav" aria-label="Головне меню">
+          <ul class="nav__list">
+            <li class="nav__item"><a class="nav__link" href="../index.html">Головна</a></li>
+            <li class="nav__item">
+              <a class="nav__link nav__link--active" href="about.html" aria-current="page">
+                Про нас
+              </a>
+            </li>
+            <li class="nav__item"><a class="nav__link" href="articles.html">Статті</a></li>
+            <li class="nav__item"><a class="nav__link" href="gallery.html">Галерея</a></li>
+            <li class="nav__item"><a class="nav__link" href="contacts.html">Контакти</a></li>
+            <li class="nav__item"><a class="nav__link" href="anchors.html">Якорі</a></li>
+          </ul>
+        </nav>
+      </div>
+    </header>
+    <main class="main">
+      <div class="container">
+        <div class="page-head">
+          <h1 class="page-head__title">Про нас</h1>
+          <p class="page-head__lead">Кілька слів про авторів цього сайту.</p>
+        </div>
+
+        <section class="section">
+          <h2 class="section__title">Хто ми</h2>
+          <p class="text">
+            Ми — студенти, що вивчають основи HTML. Цей сайт є нашим першим практичним проектом.
+          </p>
+        </section>
+
+        <section class="section">
+          <h2 class="section__title">Наша мета</h2>
+          <ul class="checklist">
+            <li class="checklist__item">Вивчити семантичну розмітку</li>
+            <li class="checklist__item">Навчитися робити валідний HTML</li>
+            <li class="checklist__item">Створювати зручну навігацію</li>
+          </ul>
+        </section>
+
+        <section class="section">
+          <h2 class="section__title">Команда</h2>
+          <div class="member">
+            <span class="member__avatar" aria-hidden="true">В</span>
+            <p class="member__info">
+              <strong class="member__name">Владислав</strong>
+              — Керівник
+            </p>
+          </div>
+        </section>
+      </div>
+    </main>
+
+    <footer class="footer">
+      <div class="container footer__inner">
+        <div class="footer__about">
+          <p class="footer__title">Мій сайт</p>
+          <p class="footer__text">Навчальний проєкт з HTML та CSS.</p>
+        </div>
+        <ul class="footer__links">
+          <li><a class="footer__link" href="about.html">Про нас</a></li>
+          <li><a class="footer__link" href="gallery.html">Галерея</a></li>
+          <li><a class="footer__link" href="contacts.html">Контакти</a></li>
+        </ul>
+        <p class="footer__copyright">&copy; 2026 Мій сайт</p>
+      </div>
+    </footer>
+  </body>
+</html>

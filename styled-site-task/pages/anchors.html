@@ -1,0 +1,140 @@
+<!doctype html>
+<html lang="uk">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Якорі — Мій сайт</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      rel="stylesheet"
+      href="https://fonts.googleapis.com/css2?family=Roboto:wght@400;500;700&amp;display=swap"
+    />
+    <link
+      rel="stylesheet"
+      href="https://cdn.jsdelivr.net/npm/modern-normalize@3.0.1/modern-normalize.min.css"
+    />
+    <link rel="stylesheet" href="../css/style.css" />
+  </head>
+  <body class="page">
+    <header class="header">
+      <div class="container header__inner">
+        <a class="logo" href="../index.html">Мій сайт</a>
+        <nav class="nav" aria-label="Головне меню">
+          <ul class="nav__list">
+            <li class="nav__item"><a class="nav__link" href="../index.html">Головна</a></li>
+            <li class="nav__item"><a class="nav__link" href="about.html">Про нас</a></li>
+            <li class="nav__item"><a class="nav__link" href="articles.html">Статті</a></li>
+            <li class="nav__item"><a class="nav__link" href="gallery.html">Галерея</a></li>
+            <li class="nav__item"><a class="nav__link" href="contacts.html">Контакти</a></li>
+            <li class="nav__item">
+              <a class="nav__link nav__link--active" href="anchors.html" aria-current="page">
+                Якорі
+              </a>
+            </li>
+          </ul>
+        </nav>
+      </div>
+    </header>
+    <main class="main">
+      <div class="container">
+        <div class="page-head">
+          <h1 class="page-head__title" id="top">Робота з якорями</h1>
+          <p class="page-head__lead">Як переходити до потрібного розділу довгої сторінки.</p>
+        </div>
+
+        <nav class="toc" aria-label="Зміст сторінки">
+          <p class="toc__title">Зміст сторінки</p>
+          <ul class="toc__list">
+            <li><a class="toc__link" href="#what">Що таке якір?</a></li>
+            <li><a class="toc__link" href="#how">Як використовувати</a></li>
+            <li><a class="toc__link" href="#examples">Приклади</a></li>
+            <li><a class="toc__link" href="#glossary">Глосарій</a></li>
+          </ul>
+        </nav>
+
+        <section class="anchor-section">
+          <h2 class="section__title" id="what">Що таке якір?</h2>
+          <p class="text">
+            Якір — це елемент сторінки з атрибутом
+            <code class="code">id</code>
+            , до якого можна перейти за посиланням. Використовується для навігації по довгих
+            сторінках.
+          </p>
+          <p class="to-top"><a class="to-top__link" href="#top">↑ Нагору</a></p>
+        </section>
+
+        <section class="anchor-section">
+          <h2 class="section__title" id="how">Як використовувати</h2>
+          <p class="text">Встановіть якір:</p>
+          <pre class="snippet"><code>&lt;h2 id="my-section"&gt;Розділ&lt;/h2&gt;</code></pre>
+          <p class="text">Створіть посилання:</p>
+          <pre
+            class="snippet"
+          ><code>&lt;a href="#my-section"&gt;Перейти до розділу&lt;/a&gt;</code></pre>
+          <p class="text">Або з іншої сторінки:</p>
+          <pre
+            class="snippet"
+          ><code>&lt;a href="anchors.html#how"&gt;Як використовувати&lt;/a&gt;</code></pre>
+          <p class="to-top"><a class="to-top__link" href="#top">↑ Нагору</a></p>
+        </section>
+
+        <section class="anchor-section">
+          <h2 class="section__title" id="examples">Приклади</h2>
+          <p class="text">Посилання на якорі цієї сторінки:</p>
+          <ul class="checklist">
+            <li class="checklist__item"><a class="link" href="#what">Що таке якір?</a></li>
+            <li class="checklist__item"><a class="link" href="#how">Як використовувати</a></li>
+            <li class="checklist__item"><a class="link" href="#glossary">Глосарій</a></li>
+            <li class="checklist__item"><a class="link" href="#top">Верх сторінки</a></li>
+          </ul>
+          <p class="to-top"><a class="to-top__link" href="#top">↑ Нагору</a></p>
+        </section>
+
+        <section class="anchor-section">
+          <h2 class="section__title" id="glossary">Глосарій</h2>
+          <dl class="glossary">
+            <dt class="glossary__term">Якір</dt>
+            <dd class="glossary__def">
+              Елемент з атрибутом
+              <code class="code">id</code>
+              , ціль переходу.
+            </dd>
+            <dt class="glossary__term">Якірне посилання</dt>
+            <dd class="glossary__def">
+              Посилання з символом
+              <code class="code">#</code>
+              , що веде до якоря.
+            </dd>
+            <dt class="glossary__term">Атрибут id</dt>
+            <dd class="glossary__def">Унікальний ідентифікатор HTML-елемента.</dd>
+            <dt class="glossary__term">Атрибут href</dt>
+            <dd class="glossary__def">
+              Адреса переходу в тезі
+              <code class="code">&lt;a&gt;</code>
+              . Для якорів починається з
+              <code class="code">#</code>
+              .
+            </dd>
+          </dl>
+          <p class="to-top"><a class="to-top__link" href="#top">↑ Нагору</a></p>
+        </section>
+      </div>
+    </main>
+
+    <footer class="footer">
+      <div class="container footer__inner">
+        <div class="footer__about">
+          <p class="footer__title">Мій сайт</p>
+          <p class="footer__text">Навчальний проєкт з HTML та CSS.</p>
+        </div>
+        <ul class="footer__links">
+          <li><a class="footer__link" href="about.html">Про нас</a></li>
+          <li><a class="footer__link" href="gallery.html">Галерея</a></li>
+          <li><a class="footer__link" href="contacts.html">Контакти</a></li>
+        </ul>
+        <p class="footer__copyright">&copy; 2026 Мій сайт</p>
+      </div>
+    </footer>
+  </body>
+</html>
