@@ -4,7 +4,7 @@
   --muted: #6f6a5f;
   --rule: #d8d2c3;
   --hover: #efeadd;
-  --mark: #9c3d26;
+  --mark: #2c4f86;
 
   --serif: 'Iowan Old Style', 'Palatino Linotype', Palatino, Georgia, serif;
   --sans: -apple-system, 'Helvetica Neue', Helvetica, Arial, sans-serif;
@@ -21,7 +21,7 @@
   --muted: #9b9586;
   --rule: #3a372f;
   --hover: #25231f;
-  --mark: #e08e6d;
+  --mark: #8fb0e8;
 
   color-scheme: dark;
 }
