@@ -1,5 +1,7 @@
 @use "../abstracts" as *;
 
+$works-tabs-count: 3;
+
 .works {
   background-color: $color-bg-light;
   @include section-padding;
@@ -12,6 +14,7 @@
     margin-bottom: 40px;
   }
 
+  // Labels for the hidden radio buttons, styled as tabs
   &__tab {
     @include button($color-white, $color-primary, $color-border);
     min-width: 160px;
@@ -22,14 +25,33 @@
       border-color: $color-primary;
     }
 
-    &[aria-selected="true"] {
-      color: $color-white;
-      background-color: $color-primary;
-      border-color: $color-primary-dark;
-    }
-
     @include mobile-down {
       flex: 1 1 100%;
+    }
+  }
+
+  &__panel {
+    display: none;
+  }
+
+  // Radio N checked -> tab N looks active and panel N is shown.
+  // Generated with a loop so adding a tab only means changing $works-tabs-count.
+  @for $i from 1 through $works-tabs-count {
+    &__radio:nth-of-type(#{$i}):checked {
+      ~ .works__tabs .works__tab:nth-child(#{$i}) {
+        color: $color-white;
+        background-color: $color-primary;
+        border-color: $color-primary-dark;
+      }
+
+      ~ .works__panels .works__panel:nth-child(#{$i}) {
+        display: block;
+      }
+    }
+
+    &__radio:nth-of-type(#{$i}):focus-visible ~ .works__tabs .works__tab:nth-child(#{$i}) {
+      outline: 2px solid $color-primary;
+      outline-offset: 2px;
     }
   }
 
@@ -73,7 +95,7 @@
   }
 
   &__name {
-    margin-bottom: 4px;
+    margin: 0 0 4px;
     font-size: 1.125rem;
     font-weight: $font-weight-medium;
   }

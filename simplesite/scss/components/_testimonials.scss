@@ -1,5 +1,7 @@
 @use "../abstracts" as *;
 
+$slides-count: 3;
+
 .testimonials {
   color: $color-white;
   background-color: $color-primary;
@@ -11,13 +13,11 @@
 }
 
 .slider {
-  position: relative;
   max-width: 760px;
   margin-inline: auto;
 
   &__viewport {
     overflow: hidden;
-    touch-action: pan-y;
   }
 
   &__track {
@@ -27,12 +27,8 @@
 
   &__slide {
     flex: 0 0 100%;
-    padding: 0 64px;
+    padding: 0 20px;
     text-align: center;
-
-    @include mobile-down {
-      padding: 0;
-    }
   }
 
   &__quote {
@@ -54,43 +50,6 @@
     color: $color-footer-text;
   }
 
-  &__arrow {
-    position: absolute;
-    top: 50%;
-    width: 48px;
-    height: 48px;
-    padding: 0;
-    border: 1px solid rgba($color-white, 0.5);
-    border-radius: 50%;
-    font-size: 1.25rem;
-    line-height: 1;
-    color: $color-white;
-    background-color: transparent;
-    cursor: pointer;
-    transform: translateY(-50%);
-    transition: background-color $transition;
-
-    @include flex-center;
-    @include focus-ring;
-
-    &:hover {
-      background-color: rgba($color-white, 0.12);
-    }
-
-    &--prev {
-      left: 0;
-    }
-
-    &--next {
-      right: 0;
-    }
-
-    @include mobile-down {
-      position: static;
-      transform: none;
-    }
-  }
-
   &__controls {
     display: flex;
     align-items: center;
@@ -107,27 +66,55 @@
   &__dot {
     width: 12px;
     height: 12px;
-    padding: 0;
     border: 1px solid $color-white;
     border-radius: 50%;
-    background-color: transparent;
     cursor: pointer;
+  }
 
-    @include focus-ring;
+  // Each arrow group has one label per slide; only the one for the current slide is shown
+  &__arrow {
+    display: none;
+    width: 48px;
+    height: 48px;
+    border: 1px solid rgba($color-white, 0.5);
+    border-radius: 50%;
+    font-size: 1.25rem;
+    line-height: 1;
+    cursor: pointer;
+    transition: background-color $transition;
 
-    &[aria-current="true"] {
-      background-color: $color-white;
+    &:hover {
+      background-color: rgba($color-white, 0.12);
     }
   }
 
-  // Without JS the slides simply stack and the controls stay hidden
-  .no-js &__track {
-    flex-direction: column;
-    gap: 40px;
-  }
+  // Radio N checked -> move the track, highlight dot N, show the arrows for slide N
+  @for $i from 1 through $slides-count {
+    &__radio:nth-of-type(#{$i}):checked {
+      ~ .slider__viewport .slider__track {
+        transform: translateX(-100% * ($i - 1));
+      }
 
-  .no-js &__arrow,
-  .no-js &__controls {
-    display: none;
+      ~ .slider__controls .slider__dot:nth-child(#{$i}) {
+        background-color: $color-white;
+      }
+
+      ~ .slider__controls .slider__arrow:nth-child(#{$i}) {
+        display: flex;
+        align-items: center;
+        justify-content: center;
+      }
+    }
+
+    &__radio:nth-of-type(#{$i}):focus-visible ~ .slider__controls .slider__dot:nth-child(#{$i}) {
+      outline: 2px solid $color-white;
+      outline-offset: 3px;
+    }
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .slider__track {
+    transition: none;
   }
 }

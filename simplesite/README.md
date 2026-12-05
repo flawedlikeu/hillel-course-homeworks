@@ -2,7 +2,7 @@
 
 Final project: a responsive one-page portfolio for a freelance designer, built from the
 [Figma design](https://www.figma.com/design/0AJ044qDtJVGznIF4X0hLx/Simple-Site-UK-EN?node-id=0-1)
-with HTML, SCSS and vanilla JavaScript.
+with HTML and SCSS only — no JavaScript.
 
 ## Live demo
 
@@ -20,27 +20,18 @@ GitHub Pages: https://flawedlikeu.github.io/hillel-course-homeworks/simplesite/
 | Testimonials | Client feedback **slider**                                                 |
 | Footer       | Contacts, navigation and social links                                      |
 
-## Interactive elements
+## Interactive elements (pure CSS, no JavaScript)
 
-All of them are plain JavaScript in [`js/main.js`](js/main.js), with no libraries.
+All interactivity is built with HTML form controls and CSS selectors — the page has no `<script>` at all.
 
-- **Burger menu** (≤ 991px). A fixed top bar with a burger button opens the menu as a dropdown
-  panel. It closes on a link click, on <kbd>Esc</kbd> (focus returns to the button), on a click
-  outside and when the screen grows to desktop size. `aria-expanded` and the button label follow
-  the state.
-- **Tabs** in _Works_. Follow the WAI-ARIA tabs pattern: <kbd>←</kbd> <kbd>→</kbd>
-  <kbd>Home</kbd> <kbd>End</kbd> move between tabs, only the active tab is in the tab order.
-  The _Works_ submenu items open the matching tab.
-- **Slider** in _Testimonials_. Arrows, dots, keyboard arrows and swipe on touch screens; it loops
-  from the last slide to the first. Hidden slides are `inert`, so the keyboard never lands on them.
-  On phones the arrows move next to the dots.
-- **Accordion** in _How I Work_ uses native `<details>`. The _Process_ submenu items open the
-  matching step.
-- **Contact form** uses the browser's own validation; on submit it shows a thank-you message
-  instead of reloading the page.
+- **Burger menu** (≤ 991px). A visually hidden checkbox (`.navbar__toggle`) and a `<label class="burger">`. `.navbar__toggle:checked ~ .navbar__list` shows the menu, and the same state turns the three lines into a cross. Works with the keyboard: <kbd>Tab</kbd> to the burger, <kbd>Space</kbd> to toggle.
+- **Tabs** in _Works_. Three visually hidden radio buttons and three `<label>`s styled as tabs. `radio:nth-of-type(N):checked` highlights tab N and shows panel N. Radios give keyboard support for free: <kbd>Tab</kbd> into the group, <kbd>←</kbd> <kbd>→</kbd> to switch.
+- **Slider** in _Testimonials_. The same radio technique: radio N moves the track with `transform: translateX(-100% * (N - 1))`, highlights dot N and shows the arrows for slide N. Arrows and dots are labels, so they loop from the last slide to the first. Keyboard: <kbd>←</kbd> <kbd>→</kbd> on the focused dot.
+- **Dropdown submenus** on desktop open with `:hover` and `:focus-within`, so they also work from the keyboard.
+- **Accordion** in _How I Work_ uses native `<details>` / `<summary>`.
+- **Contact form** relies on the browser's built-in validation (`required`, `type="email"`).
 
-Without JavaScript the site still works: the menu is shown as a plain list and the testimonials
-stack one under another.
+The tab and slider rules are generated with an SCSS `@for` loop, so adding a tab or a slide only means changing `$works-tabs-count` or `$slides-count`.
 
 ## SCSS
 
@@ -64,6 +55,7 @@ scss/
 - Class names follow BEM, and SCSS nesting (`&__element`, `&--modifier`) mirrors it.
 - Breakpoints live in mixins: `tablet-down` (≤ 991px), `mobile-down` (≤ 575px),
   `min-width-down` (≤ 374px) and `desktop-up`.
+- Loops (`@for`) generate the `:checked` rules for tabs and slides.
 - Repeated patterns are mixins: `button()`, `card`, `section-padding`, `section-text`,
   `caps()`, `focus-ring()`.
 
@@ -81,9 +73,9 @@ scss/
   "info" notes about the `/>` on void elements, which Prettier adds).
 - **CSS**: [jigsaw.w3.org](https://jigsaw.w3.org/css-validator/) reports the compiled stylesheet
   as valid, with no errors and no warnings.
-- Checked in Chromium at 1280px, 768px and 375px: no horizontal scroll, every menu link lands on
-  its section below the fixed bar, all interactive elements work with mouse and keyboard.
-- Uses only widely supported features (CSS Grid, Flexbox, `aspect-ratio`, `inert`), available in
+- Checked in Chromium at 1280px, 768px and 375px: no horizontal scroll, the burger, tabs and slider
+  work with mouse clicks and with the keyboard.
+- Uses only widely supported features (CSS Grid, Flexbox, `aspect-ratio`, `:checked`, `:focus-within`), available in
   current Chrome, Firefox, Safari and Edge.
 
 ## Getting started
@@ -97,11 +89,11 @@ npm install
 npm run watch:css
 ```
 
-| Command             | What it does                                        |
-| ------------------- | --------------------------------------------------- |
-| `npm run build:css` | Compile `scss/main.scss` into `css/styles.css`      |
-| `npm run watch:css` | Recompile on every SCSS change                      |
-| `npm run format`    | Format HTML, SCSS, JS, JSON and Markdown (Prettier) |
+| Command             | What it does                                    |
+| ------------------- | ----------------------------------------------- |
+| `npm run build:css` | Compile `scss/main.scss` into `css/styles.css`  |
+| `npm run watch:css` | Recompile on every SCSS change                  |
+| `npm run format`    | Format HTML, SCSS, JSON and Markdown (Prettier) |
 
 ## Project structure
 
@@ -110,7 +102,6 @@ simplesite/
 ├── index.html
 ├── css/styles.css     compiled from SCSS, do not edit by hand
 ├── scss/              source styles
-├── js/main.js         burger, tabs, slider, deep links, form
 ├── images/
 │   ├── project.svg
 │   └── works/         project covers

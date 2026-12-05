@@ -69,10 +69,6 @@ h3 {
 
 [id] {
   scroll-margin-top: 24px;
-
-  @include tablet-down {
-    scroll-margin-top: $header-bar-height + 16px;
-  }
 }
 
 @include mobile-down {

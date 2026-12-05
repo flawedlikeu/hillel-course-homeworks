@@ -13,43 +13,24 @@
     gap: $gap-base;
     margin-left: -0.76em;
 
+    // Small screens: hidden until the burger checkbox is checked
     @include tablet-down {
+      display: none;
       flex-direction: column;
       gap: 0;
-      margin-left: 0;
-      margin-bottom: 50px;
+      margin: 0 0 50px;
+      padding: 8px 20px 16px;
+      border-radius: $radius;
       text-align: center;
-    }
-
-    // With JS on small screens the list becomes a dropdown panel under the bar
-    .js & {
-      @include tablet-down {
-        position: fixed;
-        top: $header-bar-height;
-        right: 0;
-        left: 0;
-        z-index: 25;
-        max-height: calc(100vh - #{$header-bar-height});
-        margin: 0;
-        padding: 12px $container-padding 24px;
-        overflow-y: auto;
-        background-color: $color-white;
-        box-shadow: 0 16px 32px $color-shadow;
-        opacity: 0;
-        visibility: hidden;
-        transform: translateY(-8px);
-        transition:
-          opacity $transition,
-          transform $transition,
-          visibility $transition;
-      }
+      background-color: $color-white;
+      box-shadow: 0 16px 32px $color-shadow;
     }
   }
 
-  &--open &__list {
-    opacity: 1;
-    visibility: visible;
-    transform: translateY(0);
+  &__toggle:checked ~ &__list {
+    @include tablet-down {
+      display: flex;
+    }
   }
 
   &__item {
@@ -57,6 +38,10 @@
 
     @include tablet-down {
       border-bottom: 1px solid $color-bg-light;
+
+      &:last-child {
+        border-bottom: 0;
+      }
     }
   }
 
@@ -78,6 +63,7 @@
     }
   }
 
+  // Desktop dropdown, opened on hover and on keyboard focus
   &__submenu {
     position: absolute;
     top: 100%;
@@ -96,6 +82,7 @@
       transform $transition,
       visibility $transition;
 
+    // Inside the mobile menu the submenus are simply listed under their item
     @include tablet-down {
       position: static;
       min-width: 0;
@@ -104,8 +91,7 @@
       background-color: transparent;
       box-shadow: none;
       opacity: 1;
-      // Follows the parent panel, so a closed menu hides its submenus too
-      visibility: inherit;
+      visibility: visible;
       transform: none;
     }
   }

@@ -1,23 +1,16 @@
 @use "../abstracts" as *;
 
+// The burger is a <label> for the hidden .navbar__toggle checkbox
 .burger {
   position: relative;
   display: none;
   width: 44px;
   height: 44px;
   margin-right: -10px;
-  padding: 0;
-  border: 0;
-  background: transparent;
   cursor: pointer;
 
-  @include focus-ring(0);
-
-  // Only shown when JS is running, so the menu stays usable without it
-  .js & {
-    @include tablet-down {
-      display: block;
-    }
+  @include tablet-down {
+    display: block;
   }
 
   &__line {
@@ -42,18 +35,25 @@
       top: 28px;
     }
   }
+}
 
-  &[aria-expanded="true"] &__line {
-    &:nth-child(1) {
-      transform: translateY(7px) rotate(45deg);
-    }
-
-    &:nth-child(2) {
-      opacity: 0;
-    }
-
-    &:nth-child(3) {
-      transform: translateY(-7px) rotate(-45deg);
-    }
+// Checked state: the three lines turn into a cross
+.navbar__toggle:checked ~ .header__bar .burger__line {
+  &:nth-child(1) {
+    transform: translateY(7px) rotate(45deg);
   }
+
+  &:nth-child(2) {
+    opacity: 0;
+  }
+
+  &:nth-child(3) {
+    transform: translateY(-7px) rotate(-45deg);
+  }
+}
+
+// The checkbox is visually hidden, so its keyboard focus is shown on the burger
+.navbar__toggle:focus-visible ~ .header__bar .burger {
+  outline: 2px solid $color-primary;
+  outline-offset: 0;
 }
