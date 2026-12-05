@@ -1,0 +1,109 @@
+<!doctype html>
+<html lang="uk">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Блокові та інлайнові — Основи CSS</title>
+    <link rel="stylesheet" href="../css/style.css" />
+  </head>
+  <body>
+    <header class="header">
+      <div class="container">
+        <nav class="nav" aria-label="Сторінки завдання">
+          <ul class="nav__list">
+            <li class="nav__item"><a class="nav__link" href="../index.html">Головна</a></li>
+            <li class="nav__item">
+              <a class="nav__link nav__link--active" href="block-inline.html" aria-current="page"
+                >Блокові та інлайнові</a
+              >
+            </li>
+            <li class="nav__item"><a class="nav__link" href="no-styles.html">Без стилів</a></li>
+            <li class="nav__item"><a class="nav__link" href="normalize.html">normalize.css</a></li>
+            <li class="nav__item"><a class="nav__link" href="reset.html">reset.css</a></li>
+            <li class="nav__item">
+              <a class="nav__link" href="display.html">display і box-sizing</a>
+            </li>
+            <li class="nav__item"><a class="nav__link" href="float.html">float і clear</a></li>
+            <li class="nav__item"><a class="nav__link" href="overflow.html">overflow</a></li>
+            <li class="nav__item"><a class="nav__link" href="position.html">position</a></li>
+          </ul>
+        </nav>
+      </div>
+    </header>
+    <main class="main">
+      <div class="container">
+        <h1 class="page-title">Блокові та інлайнові елементи</h1>
+        <p class="lead">
+          Блоковий елемент починається з нового рядка і займає всю доступну ширину. Інлайновий
+          стоїть у рядку разом з текстом і займає стільки місця, скільки його вміст.
+        </p>
+
+        <section class="demo">
+          <h2 class="demo__title">div — блоковий елемент</h2>
+          <p class="demo__text">
+            Три <code class="demo__code">div</code> підряд стають один під одним. Кожен розтягується
+            на всю ширину батька, а <code class="demo__code">width</code>,
+            <code class="demo__code">height</code> і вертикальні відступи на нього діють.
+          </p>
+          <div class="stage">
+            <div class="box">Перший div займає всю ширину рядка.</div>
+            <div class="box box--accent">Другий div починається з нового рядка.</div>
+            <div class="box box--green block-demo">
+              Третьому div задано width: 300px, height: 60px і margin: 12px 0 — усе спрацювало.
+            </div>
+          </div>
+        </section>
+
+        <section class="demo">
+          <h2 class="demo__title">span — інлайновий елемент</h2>
+          <p class="demo__text">
+            Кілька <code class="demo__code">span</code> стоять в одному рядку з текстом. Їм задано
+            ті самі <code class="demo__code">width: 300px</code> і
+            <code class="demo__code">height: 60px</code>, а ще
+            <code class="demo__code">margin: 20px</code>, але розміри ігноруються, а відступ працює
+            тільки по горизонталі.
+          </p>
+          <div class="stage">
+            Звичайний текст, у який вставлено <span class="box inline-demo">перший span</span>,
+            потім ще <span class="box box--accent inline-demo">другий span</span> і
+            <span class="box box--green inline-demo">третій span</span>. Вони переносяться разом з
+            текстом, як слова.
+          </div>
+        </section>
+
+        <section class="demo">
+          <h2 class="demo__title">inline-block — щось посередині</h2>
+          <p class="demo__text">
+            З <code class="demo__code">display: inline-block</code> елемент стоїть у рядку, як span,
+            але приймає ширину, висоту та всі відступи, як div.
+          </p>
+          <div class="stage">
+            Текст до <span class="box inline-block-demo">inline-block 160×60</span
+            ><span class="box box--accent inline-block-demo">ще один</span> і текст після.
+          </div>
+        </section>
+
+        <section class="demo">
+          <h2 class="demo__title">Інші блокові та інлайнові теги</h2>
+          <p class="demo__text">
+            Блокові за замовчуванням: <code class="demo__code">p</code>,
+            <code class="demo__code">h1</code>–<code class="demo__code">h6</code>,
+            <code class="demo__code">ul</code>, <code class="demo__code">section</code>. Інлайнові:
+            <code class="demo__code">a</code>, <code class="demo__code">strong</code>,
+            <code class="demo__code">em</code>, <code class="demo__code">code</code>.
+          </p>
+          <div class="stage">
+            <p class="box">
+              Абзац p — блоковий, усередині нього <strong>strong</strong>, <em>em</em> і
+              <a href="../index.html">посилання a</a> залишаються в рядку.
+            </p>
+            <ul class="box box--accent">
+              <li>Список ul — блоковий</li>
+              <li>кожен li теж починається з нового рядка</li>
+            </ul>
+          </div>
+        </section>
+      </div>
+    </main>
+  </body>
+</html>

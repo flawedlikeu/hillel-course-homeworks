@@ -1,0 +1,75 @@
+<!doctype html>
+<html lang="uk">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Без стилів — Основи CSS</title>
+  </head>
+  <body>
+    <header>
+      <nav aria-label="Сторінки завдання">
+        <ul>
+          <li><a href="../index.html">Головна</a></li>
+          <li><a href="block-inline.html">Блокові та інлайнові</a></li>
+          <li><a href="no-styles.html" aria-current="page">Без стилів</a></li>
+          <li><a href="normalize.html">normalize.css</a></li>
+          <li><a href="reset.html">reset.css</a></li>
+          <li><a href="display.html">display і box-sizing</a></li>
+          <li><a href="float.html">float і clear</a></li>
+          <li><a href="overflow.html">overflow</a></li>
+          <li><a href="position.html">position</a></li>
+        </ul>
+      </nav>
+    </header>
+    <main>
+      <h1>Сторінка без стилів</h1>
+      <p>
+        Тут не підключено жодного CSS-файлу. Це точка відліку: так браузер показує розмітку зі
+        своїми стилями за замовчуванням. У заголовків, абзаців і списків є власні відступи, h1
+        великий і жирний, у списків є маркери і зсув зліва, посилання сині й підкреслені. Нижче та
+        сама розмітка, що й на сторінках з normalize.css і reset.css, тож їх можна порівняти,
+        перемикаючись між сторінками в меню.
+      </p>
+      <section id="sample">
+        <h2>Однакова розмітка для порівняння</h2>
+
+        <h3>Заголовок третього рівня</h3>
+        <p>
+          Звичайний абзац тексту з <a href="#sample">посиланням</a>, <strong>жирним</strong>,
+          <em>курсивом</em>, <small>дрібним текстом</small>, H<sub>2</sub>O і x<sup>2</sup>.
+        </p>
+        <h4>Заголовок четвертого рівня</h4>
+        <ul>
+          <li>Маркований список</li>
+          <li>Другий пункт</li>
+        </ul>
+        <ol>
+          <li>Нумерований список</li>
+          <li>Другий пункт</li>
+        </ol>
+        <blockquote>Цитата: блок з відступами за замовчуванням.</blockquote>
+        <hr />
+        <table>
+          <caption>
+            Таблиця
+          </caption>
+          <tr>
+            <th>Колонка 1</th>
+            <th>Колонка 2</th>
+          </tr>
+          <tr>
+            <td>Клітинка</td>
+            <td>Клітинка</td>
+          </tr>
+        </table>
+        <form action="#sample">
+          <p>
+            <label for="sample-input">Поле вводу</label>
+            <input id="sample-input" type="text" value="текст" />
+            <button type="button">Кнопка</button>
+          </p>
+        </form>
+      </section>
+    </main>
+  </body>
+</html>

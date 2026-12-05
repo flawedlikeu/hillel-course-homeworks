@@ -1,0 +1,123 @@
+<!doctype html>
+<html lang="uk">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>display і box-sizing — Основи CSS</title>
+    <link rel="stylesheet" href="../css/style.css" />
+  </head>
+  <body>
+    <header class="header">
+      <div class="container">
+        <nav class="nav" aria-label="Сторінки завдання">
+          <ul class="nav__list">
+            <li class="nav__item"><a class="nav__link" href="../index.html">Головна</a></li>
+            <li class="nav__item">
+              <a class="nav__link" href="block-inline.html">Блокові та інлайнові</a>
+            </li>
+            <li class="nav__item"><a class="nav__link" href="no-styles.html">Без стилів</a></li>
+            <li class="nav__item"><a class="nav__link" href="normalize.html">normalize.css</a></li>
+            <li class="nav__item"><a class="nav__link" href="reset.html">reset.css</a></li>
+            <li class="nav__item">
+              <a class="nav__link nav__link--active" href="display.html" aria-current="page"
+                >display і box-sizing</a
+              >
+            </li>
+            <li class="nav__item"><a class="nav__link" href="float.html">float і clear</a></li>
+            <li class="nav__item"><a class="nav__link" href="overflow.html">overflow</a></li>
+            <li class="nav__item"><a class="nav__link" href="position.html">position</a></li>
+          </ul>
+        </nav>
+      </div>
+    </header>
+    <main class="main">
+      <div class="container">
+        <h1 class="page-title">display і box-sizing</h1>
+        <p class="lead">
+          Однакові три блоки з різним значенням display, а нижче — два блоки однакової ширини з
+          різним box-sizing.
+        </p>
+
+        <section class="demo">
+          <h2 class="demo__title">display: block</h2>
+          <p class="demo__text">Кожен блок на окремому рядку і на всю ширину.</p>
+          <div class="stage display-block">
+            <div class="box">Один</div>
+            <div class="box box--accent">Два</div>
+            <div class="box box--green">Три</div>
+          </div>
+        </section>
+
+        <section class="demo">
+          <h2 class="demo__title">display: inline</h2>
+          <p class="demo__text">Блоки стали частиною рядка, як слова в тексті.</p>
+          <div class="stage display-inline">
+            <div class="box">Один</div>
+            <div class="box box--accent">Два</div>
+            <div class="box box--green">Три</div>
+          </div>
+        </section>
+
+        <section class="demo">
+          <h2 class="demo__title">display: inline-block</h2>
+          <p class="demo__text">В одному рядку, але з заданою шириною 140px.</p>
+          <div class="stage display-inline-block">
+            <div class="box">Один</div>
+            <div class="box box--accent">Два</div>
+            <div class="box box--green">Три</div>
+          </div>
+        </section>
+
+        <section class="demo">
+          <h2 class="demo__title">display: flex</h2>
+          <p class="demo__text">
+            Батько став флекс-контейнером: діти вишикувалися в рядок і поділили ширину порівну
+            (flex: 1).
+          </p>
+          <div class="stage display-flex">
+            <div class="box">Один</div>
+            <div class="box box--accent">Два</div>
+            <div class="box box--green">Три</div>
+          </div>
+        </section>
+
+        <section class="demo">
+          <h2 class="demo__title">display: grid</h2>
+          <p class="demo__text">Батько став сіткою з трьох однакових колонок.</p>
+          <div class="stage display-grid">
+            <div class="box">Один</div>
+            <div class="box box--accent">Два</div>
+            <div class="box box--green">Три</div>
+          </div>
+        </section>
+
+        <section class="demo">
+          <h2 class="demo__title">display: none</h2>
+          <p class="demo__text">Другому блоку задано display: none — він зник і не займає місця.</p>
+          <div class="stage display-none">
+            <div class="box">Один</div>
+            <div class="box box--accent">Два</div>
+            <div class="box box--green">Три</div>
+          </div>
+        </section>
+
+        <section class="demo">
+          <h2 class="demo__title">box-sizing</h2>
+          <p class="demo__text">
+            Обом блокам задано однакові width: 300px, padding: 20px і border: 10px. Зелена смужка —
+            це рівно 300px для порівняння.
+          </p>
+          <div class="stage stage--scroll">
+            <div class="ruler"></div>
+            <div class="sizing sizing--content">
+              content-box: 300px — це лише вміст. Повна ширина 300 + 2×20 + 2×10 = 360px.
+            </div>
+            <div class="sizing sizing--border">
+              border-box: 300px — це вся ширина разом з padding і border. Вміст стиснувся до 240px.
+            </div>
+          </div>
+        </section>
+      </div>
+    </main>
+  </body>
+</html>

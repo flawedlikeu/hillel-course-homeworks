@@ -1,0 +1,112 @@
+<!doctype html>
+<html lang="uk">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>float і clear — Основи CSS</title>
+    <link rel="stylesheet" href="../css/style.css" />
+  </head>
+  <body>
+    <header class="header">
+      <div class="container">
+        <nav class="nav" aria-label="Сторінки завдання">
+          <ul class="nav__list">
+            <li class="nav__item"><a class="nav__link" href="../index.html">Головна</a></li>
+            <li class="nav__item">
+              <a class="nav__link" href="block-inline.html">Блокові та інлайнові</a>
+            </li>
+            <li class="nav__item"><a class="nav__link" href="no-styles.html">Без стилів</a></li>
+            <li class="nav__item"><a class="nav__link" href="normalize.html">normalize.css</a></li>
+            <li class="nav__item"><a class="nav__link" href="reset.html">reset.css</a></li>
+            <li class="nav__item">
+              <a class="nav__link" href="display.html">display і box-sizing</a>
+            </li>
+            <li class="nav__item">
+              <a class="nav__link nav__link--active" href="float.html" aria-current="page"
+                >float і clear</a
+              >
+            </li>
+            <li class="nav__item"><a class="nav__link" href="overflow.html">overflow</a></li>
+            <li class="nav__item"><a class="nav__link" href="position.html">position</a></li>
+          </ul>
+        </nav>
+      </div>
+    </header>
+    <main class="main">
+      <div class="container">
+        <h1 class="page-title">float і clear</h1>
+        <p class="lead">
+          float виймає елемент з потоку й притискає його до краю, а текст обтікає його. clear
+          забороняє елементу стояти поруч із плаваючими.
+        </p>
+
+        <section class="demo">
+          <h2 class="demo__title">Обтікання текстом</h2>
+          <p class="demo__text">
+            Синій блок має float: left, помаранчевий — float: right. Текст абзацу обтікає обидва.
+          </p>
+          <div class="stage">
+            <div class="box float-left">float: left</div>
+            <div class="box box--accent float-right">float: right</div>
+            <p>
+              Цей текст обтікає плаваючі блоки з обох боків. Колись так верстали газетні колонки з
+              картинками: зображенню задавали float, і текст статті огортав його. Текст
+              продовжується, поки не опуститься нижче за плаваючі блоки, а тоді знову займає всю
+              ширину рядка. Ще трохи тексту, щоб було видно, як рядки повертаються на повну ширину
+              під плаваючими блоками і як працює обтікання з обох сторін одночасно.
+            </p>
+          </div>
+        </section>
+
+        <section class="demo">
+          <h2 class="demo__title">clear: both</h2>
+          <p class="demo__text">
+            Той самий синій блок з float: left, але абзацу задано clear: both — він не обтікає блок,
+            а починається під ним.
+          </p>
+          <div class="stage">
+            <div class="box float-left">float: left</div>
+            <p class="clear-both">
+              Абзац з clear: both опустився нижче за плаваючий блок і займає всю ширину.
+            </p>
+          </div>
+        </section>
+
+        <section class="demo">
+          <h2 class="demo__title">clear: left і clear: right</h2>
+          <p class="demo__text">
+            Зліва і справа плаваючі блоки. Абзац з clear: left звільняється лише від лівого, тому
+            стоїть під синім блоком, але поруч з помаранчевим.
+          </p>
+          <div class="stage">
+            <div class="box float-left">float: left</div>
+            <div class="box box--accent float-right">float: right, цей блок вищий</div>
+            <p class="clear-left">clear: left — під лівим блоком, але правий досі обтікається.</p>
+          </div>
+        </section>
+
+        <section class="demo">
+          <h2 class="demo__title">Ряд плаваючих карток і «схлопування» батька</h2>
+          <p class="demo__text">
+            Три картки з float: left стоять в ряд. Оскільки float виймає їх з потоку, помаранчева
+            рамка батька не бачить їх і схлопується до нуля. Знизу той самий ряд у батька з display:
+            flow-root (зелена рамка) — тепер він охоплює картки.
+          </p>
+          <div class="collapsed">
+            <div class="box float-card">Картка 1</div>
+            <div class="box float-card">Картка 2</div>
+            <div class="box float-card">Картка 3</div>
+          </div>
+          <div class="box box--green clear-both">
+            Елемент з clear: both після карток стає під ними.
+          </div>
+          <div class="flow-root">
+            <div class="box float-card">Картка 1</div>
+            <div class="box float-card">Картка 2</div>
+            <div class="box float-card">Картка 3</div>
+          </div>
+        </section>
+      </div>
+    </main>
+  </body>
+</html>

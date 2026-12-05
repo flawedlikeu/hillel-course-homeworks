@@ -1,0 +1,80 @@
+<!doctype html>
+<html lang="uk">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>normalize.css — Основи CSS</title>
+    <link rel="stylesheet" href="../css/normalize.css" />
+  </head>
+  <body>
+    <header>
+      <nav aria-label="Сторінки завдання">
+        <ul>
+          <li><a href="../index.html">Головна</a></li>
+          <li><a href="block-inline.html">Блокові та інлайнові</a></li>
+          <li><a href="no-styles.html">Без стилів</a></li>
+          <li><a href="normalize.html" aria-current="page">normalize.css</a></li>
+          <li><a href="reset.html">reset.css</a></li>
+          <li><a href="display.html">display і box-sizing</a></li>
+          <li><a href="float.html">float і clear</a></li>
+          <li><a href="overflow.html">overflow</a></li>
+          <li><a href="position.html">position</a></li>
+        </ul>
+      </nav>
+    </header>
+    <main>
+      <h1>Сторінка з normalize.css</h1>
+      <p>
+        Тут підключено лише normalize.css. Якщо порівняти зі сторінкою без стилів, структура майже
+        та сама: заголовки такого ж розміру, у списків є маркери й відступи, цитата зсунута,
+        посилання сині. Змінилося кілька дрібниць: зник відступ 8px навколо всієї сторінки (у body
+        прибрано margin), рядки стали трохи щільнішими (line-height 1.15 замість normal), а поле
+        вводу й кнопка тепер пишуть тим самим шрифтом, що й сторінка, — Times 16px замість дрібного
+        Arial 13px. Решта правил normalize.css для очей у Chrome непомітна, бо вони виправляють
+        відмінності між різними браузерами. Висновок: normalize.css не прибирає стилі браузера, а
+        робить їх однаковими та зручнішими, тобто це «виправлення відмінностей», а не «чистий
+        аркуш».
+      </p>
+      <section id="sample">
+        <h2>Однакова розмітка для порівняння</h2>
+
+        <h3>Заголовок третього рівня</h3>
+        <p>
+          Звичайний абзац тексту з <a href="#sample">посиланням</a>, <strong>жирним</strong>,
+          <em>курсивом</em>, <small>дрібним текстом</small>, H<sub>2</sub>O і x<sup>2</sup>.
+        </p>
+        <h4>Заголовок четвертого рівня</h4>
+        <ul>
+          <li>Маркований список</li>
+          <li>Другий пункт</li>
+        </ul>
+        <ol>
+          <li>Нумерований список</li>
+          <li>Другий пункт</li>
+        </ol>
+        <blockquote>Цитата: блок з відступами за замовчуванням.</blockquote>
+        <hr />
+        <table>
+          <caption>
+            Таблиця
+          </caption>
+          <tr>
+            <th>Колонка 1</th>
+            <th>Колонка 2</th>
+          </tr>
+          <tr>
+            <td>Клітинка</td>
+            <td>Клітинка</td>
+          </tr>
+        </table>
+        <form action="#sample">
+          <p>
+            <label for="sample-input">Поле вводу</label>
+            <input id="sample-input" type="text" value="текст" />
+            <button type="button">Кнопка</button>
+          </p>
+        </form>
+      </section>
+    </main>
+  </body>
+</html>

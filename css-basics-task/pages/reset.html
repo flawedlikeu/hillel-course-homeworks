@@ -1,0 +1,80 @@
+<!doctype html>
+<html lang="uk">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>reset.css — Основи CSS</title>
+    <link rel="stylesheet" href="../css/reset.css" />
+  </head>
+  <body>
+    <header>
+      <nav aria-label="Сторінки завдання">
+        <ul>
+          <li><a href="../index.html">Головна</a></li>
+          <li><a href="block-inline.html">Блокові та інлайнові</a></li>
+          <li><a href="no-styles.html">Без стилів</a></li>
+          <li><a href="normalize.html">normalize.css</a></li>
+          <li><a href="reset.html" aria-current="page">reset.css</a></li>
+          <li><a href="display.html">display і box-sizing</a></li>
+          <li><a href="float.html">float і clear</a></li>
+          <li><a href="overflow.html">overflow</a></li>
+          <li><a href="position.html">position</a></li>
+        </ul>
+      </nav>
+    </header>
+    <main>
+      <h1>Сторінка з reset.css</h1>
+      <p>
+        Тут підключено лише reset.css. Різниця видна одразу: у всіх елементів обнулено margin і
+        padding, тому текст притиснутий до країв вікна, а блоки стоять впритул один до одного.
+        Заголовки стали такого самого розміру й товщини, як звичайний текст, strong більше не
+        жирний, em не курсивний, а H2O і x2 написані в один рядок без зміщення індексів. У списків
+        зникли маркери й відступи, цитата втратила зсув, рядки стали тісними, бо line-height
+        дорівнює 1. Посилання при цьому залишилися синіми й підкресленими, а поле вводу й кнопка не
+        змінилися — reset.css їх не чіпає. Висновок: reset.css стирає майже всі стилі браузера, щоб
+        розробник задавав усе сам з нуля, тоді як normalize.css зберігає корисні стилі й лише
+        вирівнює їх.
+      </p>
+      <section id="sample">
+        <h2>Однакова розмітка для порівняння</h2>
+
+        <h3>Заголовок третього рівня</h3>
+        <p>
+          Звичайний абзац тексту з <a href="#sample">посиланням</a>, <strong>жирним</strong>,
+          <em>курсивом</em>, <small>дрібним текстом</small>, H<sub>2</sub>O і x<sup>2</sup>.
+        </p>
+        <h4>Заголовок четвертого рівня</h4>
+        <ul>
+          <li>Маркований список</li>
+          <li>Другий пункт</li>
+        </ul>
+        <ol>
+          <li>Нумерований список</li>
+          <li>Другий пункт</li>
+        </ol>
+        <blockquote>Цитата: блок з відступами за замовчуванням.</blockquote>
+        <hr />
+        <table>
+          <caption>
+            Таблиця
+          </caption>
+          <tr>
+            <th>Колонка 1</th>
+            <th>Колонка 2</th>
+          </tr>
+          <tr>
+            <td>Клітинка</td>
+            <td>Клітинка</td>
+          </tr>
+        </table>
+        <form action="#sample">
+          <p>
+            <label for="sample-input">Поле вводу</label>
+            <input id="sample-input" type="text" value="текст" />
+            <button type="button">Кнопка</button>
+          </p>
+        </form>
+      </section>
+    </main>
+  </body>
+</html>

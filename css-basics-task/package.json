@@ -1,0 +1,13 @@
+{
+  "name": "css-basics-task",
+  "version": "1.0.0",
+  "private": true,
+  "description": "CSS basics: block and inline elements, normalize vs reset, display, box-sizing, float, overflow, position",
+  "scripts": {
+    "format": "prettier --write \"**/*.{html,css,md,json}\" \"!css/normalize.css\"",
+    "format:check": "prettier --check \"**/*.{html,css,md,json}\" \"!css/normalize.css\""
+  },
+  "devDependencies": {
+    "prettier": "^3.6.2"
+  }
+}

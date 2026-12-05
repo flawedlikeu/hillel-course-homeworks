@@ -1,0 +1,106 @@
+<!doctype html>
+<html lang="uk">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>overflow — Основи CSS</title>
+    <link rel="stylesheet" href="../css/style.css" />
+  </head>
+  <body>
+    <header class="header">
+      <div class="container">
+        <nav class="nav" aria-label="Сторінки завдання">
+          <ul class="nav__list">
+            <li class="nav__item"><a class="nav__link" href="../index.html">Головна</a></li>
+            <li class="nav__item">
+              <a class="nav__link" href="block-inline.html">Блокові та інлайнові</a>
+            </li>
+            <li class="nav__item"><a class="nav__link" href="no-styles.html">Без стилів</a></li>
+            <li class="nav__item"><a class="nav__link" href="normalize.html">normalize.css</a></li>
+            <li class="nav__item"><a class="nav__link" href="reset.html">reset.css</a></li>
+            <li class="nav__item">
+              <a class="nav__link" href="display.html">display і box-sizing</a>
+            </li>
+            <li class="nav__item"><a class="nav__link" href="float.html">float і clear</a></li>
+            <li class="nav__item">
+              <a class="nav__link nav__link--active" href="overflow.html" aria-current="page"
+                >overflow</a
+              >
+            </li>
+            <li class="nav__item"><a class="nav__link" href="position.html">position</a></li>
+          </ul>
+        </nav>
+      </div>
+    </header>
+    <main class="main">
+      <div class="container">
+        <h1 class="page-title">overflow</h1>
+        <p class="lead">
+          Контейнери однакового розміру 100% × 120px з однаковим довгим текстом. Змінюється лише
+          значення overflow.
+        </p>
+
+        <section class="demo">
+          <h2 class="demo__title">Вертикальне переповнення</h2>
+          <div class="overflow-grid">
+            <div class="overflow-cell overflow-cell--visible">
+              <p class="overflow-label">overflow: visible</p>
+              <div class="overflow-box overflow-box--visible">
+                Цей текст довший, ніж вміщується в контейнер висотою 120 пікселів. Подивіться, що
+                робить з ним властивість overflow: залишає вмістом назовні, обрізає чи додає
+                прокрутку. Текст продовжується ще кількома реченнями, щоб точно не вміститися в
+                рамку.
+              </div>
+            </div>
+            <div class="overflow-cell">
+              <p class="overflow-label">overflow: hidden</p>
+              <div class="overflow-box overflow-box--hidden">
+                Цей текст довший, ніж вміщується в контейнер висотою 120 пікселів. Подивіться, що
+                робить з ним властивість overflow: залишає вмістом назовні, обрізає чи додає
+                прокрутку. Текст продовжується ще кількома реченнями, щоб точно не вміститися в
+                рамку.
+              </div>
+            </div>
+            <div class="overflow-cell">
+              <p class="overflow-label">overflow: scroll</p>
+              <div class="overflow-box overflow-box--scroll" tabindex="0">
+                Цей текст довший, ніж вміщується в контейнер висотою 120 пікселів. Подивіться, що
+                робить з ним властивість overflow: залишає вмістом назовні, обрізає чи додає
+                прокрутку. Текст продовжується ще кількома реченнями, щоб точно не вміститися в
+                рамку.
+              </div>
+            </div>
+            <div class="overflow-cell">
+              <p class="overflow-label">overflow: auto</p>
+              <div class="overflow-box overflow-box--auto" tabindex="0">
+                Цей текст довший, ніж вміщується в контейнер висотою 120 пікселів. Подивіться, що
+                робить з ним властивість overflow: залишає вмістом назовні, обрізає чи додає
+                прокрутку. Текст продовжується ще кількома реченнями, щоб точно не вміститися в
+                рамку.
+              </div>
+            </div>
+          </div>
+          <p class="demo__text">
+            visible (за замовчуванням) — текст вилазить за рамку і накладається на те, що нижче.
+            hidden — усе зайве обрізано. scroll — смуги прокрутки є завжди, навіть коли не потрібні.
+            auto — прокрутка з'являється лише тоді, коли вміст не вміщується.
+          </p>
+        </section>
+
+        <section class="demo">
+          <h2 class="demo__title">Горизонтальне переповнення</h2>
+          <p class="overflow-label">white-space: nowrap + overflow-x: auto</p>
+          <div class="overflow-box overflow-box--x" tabindex="0">
+            Дуже довгий рядок без переносів, який не вміщується в ширину контейнера, тому знизу
+            з'являється горизонтальна смуга прокрутки.
+          </div>
+          <p class="overflow-label">overflow: hidden + text-overflow: ellipsis</p>
+          <div class="overflow-box overflow-box--ellipsis">
+            Дуже довгий рядок без переносів, який обрізається трьома крапками в кінці замість
+            прокрутки.
+          </div>
+        </section>
+      </div>
+    </main>
+  </body>
+</html>
