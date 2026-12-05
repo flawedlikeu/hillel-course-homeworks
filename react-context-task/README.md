@@ -6,7 +6,7 @@ The context holds a list of users, the selected user, the user's favorites and t
 
 ## Demo
 
-**Live demo:** https://YOUR-DEPLOYMENT-URL
+**Live demo:** https://react-context-task.vercel.app
 
 ## What it shows
 
