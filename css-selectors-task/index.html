@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html lang="uk">
+  <head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>CSS-селектори та їх вага</title>
+    <link rel="stylesheet" href="style.css">
+  </head>
+  <body>
+    <h1>Застосовується до тегу h1, вага 1</h1>
+
+    <p class="note">Застосовується до елементів з класом note, вага 10</p>
+
+    <h2 id="intro">Застосовується до елемента з id intro, вага 100</h2>
+
+    <p data-type="info">Застосовується до елементів з атрибутом data-type="info", вага 10</p>
+
+    <div>
+      <p>
+        <em>Застосовується до тегів em, вкладених у div на будь-якому рівні, вага 2</em>
+      </p>
+    </div>
+
+    <ul>
+      <li>Застосовується до тегів li, вкладених в ul на першому рівні, вага 2</li>
+    </ul>
+
+    <p class="warning">Застосовується до тегів p з класом warning, вага 11</p>
+
+    <h3 class="subtitle" data-level="3">
+      Застосовується до тегів h3 з класом subtitle та атрибутом data-level, вага 21
+    </h3>
+
+    <div id="box">
+      <p class="text">
+        Застосовується до тегів p з класом text, вкладених на першому рівні в div з id box, вага 112
+      </p>
+    </div>
+
+    <div class="gallery">
+      <ol>
+        <li data-index="1">
+          Застосовується до тегів li з атрибутом data-index, вкладених на будь-якому рівні в div з
+          класом gallery, вага 22
+        </li>
+      </ol>
+    </div>
+  </body>
+</html>
