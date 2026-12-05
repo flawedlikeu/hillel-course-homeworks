@@ -1,7 +1,15 @@
 @use "variables" as *;
 
+// Media queries
+
 @mixin tablet-down {
   @media (max-width: $breakpoint-tablet) {
+    @content;
+  }
+}
+
+@mixin desktop-up {
+  @media (min-width: #{$breakpoint-tablet + 1}) {
     @content;
   }
 }
@@ -18,10 +26,18 @@
   }
 }
 
+// Helpers
+
 @mixin flex-center {
   display: flex;
   align-items: center;
   justify-content: center;
+}
+
+@mixin list-reset {
+  margin: 0;
+  padding: 0;
+  list-style: none;
 }
 
 @mixin section-text {
@@ -30,9 +46,64 @@
   line-height: $line-height-base;
 }
 
+@mixin section-padding {
+  padding-top: $section-padding-top;
+  padding-bottom: $section-padding-bottom;
+
+  @include mobile-down {
+    padding-top: $section-padding-mobile-top;
+    padding-bottom: $section-padding-mobile-bottom;
+  }
+}
+
 @mixin interactive-link {
+  transition: color $transition;
+
   &:hover,
-  &:focus {
+  &:focus-visible {
     color: $color-primary;
+  }
+}
+
+@mixin focus-ring($offset: 2px) {
+  &:focus-visible {
+    outline: 2px solid $color-primary;
+    outline-offset: $offset;
+  }
+}
+
+@mixin caps($size: 1rem) {
+  font-size: $size;
+  letter-spacing: $letter-spacing-nav;
+  text-transform: uppercase;
+}
+
+// Buttons: one base, color variants passed in
+@mixin button($bg: $color-primary, $color: $color-white, $border: $color-primary) {
+  @include flex-center;
+  @include caps;
+  min-height: 52px;
+  padding: 0.5em 1.5em;
+  border: 1px solid $border;
+  border-radius: 0;
+  color: $color;
+  background-color: $bg;
+  font-family: inherit;
+  cursor: pointer;
+  transition:
+    background-color $transition,
+    color $transition,
+    opacity $transition;
+
+  @include focus-ring;
+}
+
+@mixin card {
+  padding: 30px;
+  border-radius: $radius;
+  background-color: $color-bg-light;
+
+  @include mobile-down {
+    padding: 24px 20px;
   }
 }

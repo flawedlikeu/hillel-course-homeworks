@@ -1,0 +1,48 @@
+@use "../abstracts" as *;
+
+.accordion {
+  &__item {
+    padding: 18px 0;
+    border-bottom: 1px solid $color-bg-light;
+
+    &:first-child {
+      padding-top: 0;
+    }
+
+    &:last-child {
+      border-bottom: 0;
+    }
+
+    &[open] .accordion__summary::after {
+      content: "–";
+    }
+  }
+
+  &__summary {
+    position: relative;
+    display: block;
+    padding-right: 30px;
+    font-weight: $font-weight-medium;
+    letter-spacing: $letter-spacing-body;
+    list-style: none;
+    cursor: pointer;
+
+    @include focus-ring;
+
+    &::after {
+      content: "+";
+      position: absolute;
+      top: 0;
+      right: 0;
+      font-size: 1.25rem;
+      font-weight: $font-weight-regular;
+      line-height: 1;
+      color: $color-primary;
+    }
+  }
+
+  &__panel {
+    margin-top: 12px;
+    @include section-text;
+  }
+}

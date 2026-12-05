@@ -1,0 +1,133 @@
+@use "../abstracts" as *;
+
+.testimonials {
+  color: $color-white;
+  background-color: $color-primary;
+  @include section-padding;
+
+  .section__lead {
+    color: $color-footer-text;
+  }
+}
+
+.slider {
+  position: relative;
+  max-width: 760px;
+  margin-inline: auto;
+
+  &__viewport {
+    overflow: hidden;
+    touch-action: pan-y;
+  }
+
+  &__track {
+    display: flex;
+    transition: transform 0.4s ease;
+  }
+
+  &__slide {
+    flex: 0 0 100%;
+    padding: 0 64px;
+    text-align: center;
+
+    @include mobile-down {
+      padding: 0;
+    }
+  }
+
+  &__quote {
+    margin: 0 0 24px;
+    font-size: 1.25rem;
+    line-height: $line-height-base;
+
+    @include mobile-down {
+      font-size: 1.0625rem;
+    }
+  }
+
+  &__author {
+    font-weight: $font-weight-medium;
+  }
+
+  &__role {
+    font-size: 0.875rem;
+    color: $color-footer-text;
+  }
+
+  &__arrow {
+    position: absolute;
+    top: 50%;
+    width: 48px;
+    height: 48px;
+    padding: 0;
+    border: 1px solid rgba($color-white, 0.5);
+    border-radius: 50%;
+    font-size: 1.25rem;
+    line-height: 1;
+    color: $color-white;
+    background-color: transparent;
+    cursor: pointer;
+    transform: translateY(-50%);
+    transition: background-color $transition;
+
+    @include flex-center;
+    @include focus-ring;
+
+    &:hover {
+      background-color: rgba($color-white, 0.12);
+    }
+
+    &--prev {
+      left: 0;
+    }
+
+    &--next {
+      right: 0;
+    }
+
+    @include mobile-down {
+      position: static;
+      transform: none;
+    }
+  }
+
+  &__controls {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 16px;
+    margin-top: 32px;
+  }
+
+  &__dots {
+    display: flex;
+    gap: 10px;
+  }
+
+  &__dot {
+    width: 12px;
+    height: 12px;
+    padding: 0;
+    border: 1px solid $color-white;
+    border-radius: 50%;
+    background-color: transparent;
+    cursor: pointer;
+
+    @include focus-ring;
+
+    &[aria-current="true"] {
+      background-color: $color-white;
+    }
+  }
+
+  // Without JS the slides simply stack and the controls stay hidden
+  .no-js &__track {
+    flex-direction: column;
+    gap: 40px;
+  }
+
+  .no-js &__arrow,
+  .no-js &__controls {
+    display: none;
+  }
+}

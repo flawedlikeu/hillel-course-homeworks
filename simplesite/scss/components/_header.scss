@@ -8,6 +8,34 @@
   background-color: $color-bg-light;
 
   @include tablet-down {
+    padding-top: $header-bar-height + 50px;
     padding-bottom: 80px;
+  }
+
+  // Mobile top bar: holds the brand and the burger button
+  &__bar {
+    display: none;
+
+    // Fixed to the top of the screen so the menu is reachable from anywhere on the page
+    @include tablet-down {
+      position: fixed;
+      top: 0;
+      right: 0;
+      left: 0;
+      z-index: 30;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      height: $header-bar-height;
+      padding-inline: $container-padding;
+      background-color: $color-bg-light;
+      box-shadow: 0 1px 0 $color-border;
+    }
+  }
+
+  &__brand {
+    font-weight: $font-weight-medium;
+    color: $color-primary;
+    @include caps(0.875rem);
   }
 }

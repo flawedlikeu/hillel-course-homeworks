@@ -1,0 +1,17 @@
+@use "../abstracts" as *;
+
+.section {
+  max-width: 100%;
+
+  &__title {
+    margin-bottom: $section-title-margin-bottom;
+    text-align: center;
+  }
+
+  &__lead {
+    max-width: $container-narrow-width;
+    margin: (-$section-title-margin-bottom + 12px) auto $section-title-margin-bottom;
+    text-align: center;
+    @include section-text;
+  }
+}

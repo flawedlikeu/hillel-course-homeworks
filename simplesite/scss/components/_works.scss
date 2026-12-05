@@ -1,0 +1,85 @@
+@use "../abstracts" as *;
+
+.works {
+  background-color: $color-bg-light;
+  @include section-padding;
+
+  &__tabs {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 8px;
+    margin-bottom: 40px;
+  }
+
+  &__tab {
+    @include button($color-white, $color-primary, $color-border);
+    min-width: 160px;
+    min-height: 46px;
+    font-size: 0.875rem;
+
+    &:hover {
+      border-color: $color-primary;
+    }
+
+    &[aria-selected="true"] {
+      color: $color-white;
+      background-color: $color-primary;
+      border-color: $color-primary-dark;
+    }
+
+    @include mobile-down {
+      flex: 1 1 100%;
+    }
+  }
+
+  &__grid {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 30px;
+
+    @include tablet-down {
+      grid-template-columns: repeat(2, 1fr);
+    }
+
+    @include mobile-down {
+      grid-template-columns: 1fr;
+    }
+  }
+
+  &__card {
+    overflow: hidden;
+    border: 1px solid $color-border;
+    border-radius: $radius;
+    background-color: $color-white;
+    transition:
+      box-shadow $transition,
+      transform $transition;
+
+    &:hover {
+      box-shadow: 0 16px 32px $color-shadow;
+      transform: translateY(-4px);
+    }
+  }
+
+  &__img {
+    width: 100%;
+    aspect-ratio: 3 / 2;
+    object-fit: cover;
+  }
+
+  &__body {
+    padding: 20px 24px 24px;
+  }
+
+  &__name {
+    margin-bottom: 4px;
+    font-size: 1.125rem;
+    font-weight: $font-weight-medium;
+  }
+
+  &__type {
+    font-size: 0.875rem;
+    @include section-text;
+  }
+}

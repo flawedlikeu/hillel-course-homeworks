@@ -4,10 +4,13 @@
   "private": true,
   "description": "Simple Site UK-EN — portfolio landing page from Figma",
   "scripts": {
-    "build:css": "sass scss/main.scss css/styles.css --style=expanded",
-    "watch:css": "sass scss/main.scss css/styles.css --watch --style=expanded"
+    "build:css": "sass scss/main.scss css/styles.css --style=expanded --no-source-map",
+    "watch:css": "sass scss/main.scss css/styles.css --watch --style=expanded --no-source-map",
+    "format": "prettier --write \"**/*.{html,scss,js,json,md}\" \"!css/**\"",
+    "format:check": "prettier --check \"**/*.{html,scss,js,json,md}\" \"!css/**\""
   },
   "devDependencies": {
+    "prettier": "^3.6.2",
     "sass": "^1.89.2"
   }
 }

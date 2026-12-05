@@ -1,0 +1,83 @@
+@use "../abstracts" as *;
+
+.workspace {
+  background-color: $color-white;
+  @include section-padding;
+
+  &__grid {
+    display: grid;
+    grid-template-columns: 1fr 2fr 1fr;
+    grid-template-areas: "left main right";
+    gap: 40px;
+
+    @include tablet-down {
+      grid-template-columns: 1fr 1fr;
+      grid-template-areas:
+        "main main"
+        "left right";
+    }
+
+    @include mobile-down {
+      grid-template-columns: 1fr;
+      grid-template-areas:
+        "main"
+        "left"
+        "right";
+    }
+  }
+
+  &__col {
+    @include card;
+
+    &--left {
+      grid-area: left;
+    }
+
+    &--main {
+      grid-area: main;
+      border: 1px solid $color-bg-light;
+      background-color: $color-white;
+    }
+
+    &--right {
+      grid-area: right;
+    }
+  }
+
+  &__col-title {
+    margin-bottom: 12px;
+
+    &--spaced {
+      margin-top: 40px;
+    }
+  }
+}
+
+.works-list {
+  display: flex;
+  flex-direction: column;
+  gap: 16px;
+
+  &__item {
+    display: flex;
+    flex-direction: column;
+    gap: 2px;
+    padding-bottom: 16px;
+    border-bottom: 1px solid $color-border;
+
+    &:last-child {
+      padding-bottom: 0;
+      border-bottom: 0;
+    }
+  }
+
+  &__name {
+    font-weight: $font-weight-medium;
+    letter-spacing: $letter-spacing-body;
+  }
+
+  &__type {
+    font-size: 0.875rem;
+    color: $color-text-muted;
+  }
+}

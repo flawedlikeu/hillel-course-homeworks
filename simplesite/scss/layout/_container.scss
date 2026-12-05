@@ -6,7 +6,6 @@
 
   &--narrow {
     width: min(100% - $container-padding * 2, $container-narrow-width);
-    margin-inline: auto;
   }
 }
 

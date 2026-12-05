@@ -1,54 +1,85 @@
-<!DOCTYPE html>
-<html lang="en">
+<!doctype html>
+<html lang="en" class="no-js">
   <head>
     <meta charset="UTF-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-    <title>Simple Site</title>
+    <meta
+      name="description"
+      content="Ostap Ivanenko — freelance designer. Branding, web design and illustration."
+    />
+    <title>Simple Site — Ostap Ivanenko</title>
+    <script>
+      document.documentElement.classList.replace("no-js", "js");
+    </script>
     <link rel="preconnect" href="https://fonts.googleapis.com" />
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
     <link
-      href="https://fonts.googleapis.com/css2?family=Roboto:wght@400;500&display=swap"
       rel="stylesheet"
+      href="https://fonts.googleapis.com/css2?family=Roboto:wght@400;500&amp;display=swap"
     />
     <link
       rel="stylesheet"
       href="https://cdn.jsdelivr.net/npm/modern-normalize@3.0.1/modern-normalize.min.css"
     />
     <link rel="stylesheet" href="css/styles.css" />
+    <script src="js/main.js" defer></script>
   </head>
   <body>
-    <header class="header">
+    <header class="header" id="top">
       <div class="container">
         <nav class="navbar" aria-label="Main navigation">
-          <ul class="navbar__list">
+          <div class="header__bar">
+            <a class="header__brand" href="#top">Ostap Ivanenko</a>
+            <button
+              class="burger"
+              type="button"
+              aria-expanded="false"
+              aria-controls="main-menu"
+              aria-label="Open menu"
+            >
+              <span class="burger__line"></span>
+              <span class="burger__line"></span>
+              <span class="burger__line"></span>
+            </button>
+          </div>
+
+          <ul class="navbar__list" id="main-menu">
             <li class="navbar__item">
-              <a href="#" class="navbar__link navbar__link--active">Home</a>
+              <a href="#top" class="navbar__link navbar__link--active" aria-current="page">Home</a>
             </li>
             <li class="navbar__item">
               <a href="#about" class="navbar__link">About</a>
             </li>
             <li class="navbar__item">
-              <a href="#workspace" class="navbar__link">Works</a>
+              <a href="#works" class="navbar__link">Works</a>
               <ul class="navbar__submenu">
-                <li><a href="#" class="navbar__sublink">Branding</a></li>
-                <li><a href="#" class="navbar__sublink">Web Design</a></li>
-                <li><a href="#" class="navbar__sublink">Illustration</a></li>
+                <li>
+                  <a href="#works" class="navbar__sublink" data-tab-target="branding">Branding</a>
+                </li>
+                <li>
+                  <a href="#works" class="navbar__sublink" data-tab-target="web">Web Design</a>
+                </li>
+                <li>
+                  <a href="#works" class="navbar__sublink" data-tab-target="illustration"
+                    >Illustration</a
+                  >
+                </li>
               </ul>
             </li>
             <li class="navbar__item">
-              <a href="#workspace" class="navbar__link">Process</a>
+              <a href="#process" class="navbar__link">Process</a>
               <ul class="navbar__submenu">
-                <li><a href="#" class="navbar__sublink">Discovery</a></li>
-                <li><a href="#" class="navbar__sublink">Design</a></li>
-                <li><a href="#" class="navbar__sublink">Delivery</a></li>
+                <li><a href="#process" class="navbar__sublink" data-step="0">Discovery</a></li>
+                <li><a href="#process" class="navbar__sublink" data-step="2">Design</a></li>
+                <li><a href="#process" class="navbar__sublink" data-step="3">Delivery</a></li>
               </ul>
             </li>
             <li class="navbar__item">
-              <a href="#workspace" class="navbar__link">Contacts</a>
+              <a href="#contacts" class="navbar__link">Contacts</a>
               <ul class="navbar__submenu">
                 <li><a href="mailto:hello@example.com" class="navbar__sublink">Email</a></li>
-                <li><a href="#" class="navbar__sublink">Telegram</a></li>
-                <li><a href="#" class="navbar__sublink">Instagram</a></li>
+                <li><a href="#contacts" class="navbar__sublink">Contact form</a></li>
+                <li><a href="#testimonials" class="navbar__sublink">Testimonials</a></li>
               </ul>
             </li>
           </ul>
@@ -57,11 +88,10 @@
         <div class="hero">
           <h1 class="hero__title">Design and Layout</h1>
           <p class="hero__description">
-            Lorem Ipsum is a placeholder text commonly used in printing and web
-            design. Lorem Ipsum has been the standard dummy text for Latin
-            scripts since the 16th century.
+            Lorem Ipsum is a placeholder text commonly used in printing and web design. Lorem Ipsum
+            has been the standard dummy text for Latin scripts since the 16th century.
           </p>
-          <a href="#" class="hero__button">Write to me</a>
+          <a href="#contacts" class="hero__button">Write to me</a>
         </div>
       </div>
     </header>
@@ -71,16 +101,15 @@
         <div class="container container--narrow">
           <h2 class="about__title">About Me</h2>
           <p class="about__description">
-            Lorem Ipsum is a placeholder text commonly used in printing and web
-            design. Lorem Ipsum has been the standard dummy text for Latin
-            scripts since the 16th century.
+            Lorem Ipsum is a placeholder text commonly used in printing and web design. Lorem Ipsum
+            has been the standard dummy text for Latin scripts since the 16th century.
           </p>
         </div>
       </section>
 
-      <section class="experience section">
+      <section class="experience section" aria-labelledby="experience-title">
         <div class="container">
-          <h2 class="visually-hidden">My Experience</h2>
+          <h2 class="visually-hidden" id="experience-title">My Experience</h2>
           <ul class="experience__list">
             <li class="experience__item">
               <img
@@ -104,8 +133,8 @@
                 height="50"
               />
               <div class="experience__text">
-                <p class="experience__number">40+</p>
-                <p class="experience__label">projects</p>
+                <p class="experience__number">25</p>
+                <p class="experience__label">clients</p>
               </div>
             </li>
             <li class="experience__item">
@@ -117,8 +146,8 @@
                 height="50"
               />
               <div class="experience__text">
-                <p class="experience__number">40+</p>
-                <p class="experience__label">projects</p>
+                <p class="experience__number">6</p>
+                <p class="experience__label">years of practice</p>
               </div>
             </li>
             <li class="experience__item">
@@ -130,8 +159,8 @@
                 height="50"
               />
               <div class="experience__text">
-                <p class="experience__number">40+</p>
-                <p class="experience__label">projects</p>
+                <p class="experience__number">12</p>
+                <p class="experience__label">design awards</p>
               </div>
             </li>
             <li class="experience__item">
@@ -143,8 +172,8 @@
                 height="50"
               />
               <div class="experience__text">
-                <p class="experience__number">40+</p>
-                <p class="experience__label">projects</p>
+                <p class="experience__number">8</p>
+                <p class="experience__label">countries</p>
               </div>
             </li>
             <li class="experience__item">
@@ -156,97 +185,311 @@
                 height="50"
               />
               <div class="experience__text">
-                <p class="experience__number">40+</p>
-                <p class="experience__label">projects</p>
+                <p class="experience__number">15</p>
+                <p class="experience__label">workshops</p>
               </div>
             </li>
           </ul>
         </div>
       </section>
 
-      <section id="workspace" class="workspace section">
+      <section id="works" class="works section" aria-labelledby="works-title">
         <div class="container">
-          <h2 class="workspace__intro">How I Work</h2>
+          <h2 class="section__title" id="works-title">Selected Works</h2>
+          <p class="section__lead">A few recent projects, grouped by the kind of work.</p>
+
+          <div class="works__tabs" role="tablist" aria-label="Work categories">
+            <button
+              class="works__tab"
+              type="button"
+              role="tab"
+              id="tab-branding"
+              aria-selected="true"
+              aria-controls="panel-branding"
+              data-tab="branding"
+            >
+              Branding
+            </button>
+            <button
+              class="works__tab"
+              type="button"
+              role="tab"
+              id="tab-web"
+              aria-selected="false"
+              aria-controls="panel-web"
+              tabindex="-1"
+              data-tab="web"
+            >
+              Web Design
+            </button>
+            <button
+              class="works__tab"
+              type="button"
+              role="tab"
+              id="tab-illustration"
+              aria-selected="false"
+              aria-controls="panel-illustration"
+              tabindex="-1"
+              data-tab="illustration"
+            >
+              Illustration
+            </button>
+          </div>
+
+          <div
+            class="works__panel"
+            role="tabpanel"
+            id="panel-branding"
+            aria-labelledby="tab-branding"
+          >
+            <ul class="works__grid">
+              <li class="works__card">
+                <img
+                  class="works__img"
+                  src="images/works/branding-coffee.svg"
+                  alt="Coffee house logo on a light background"
+                  width="600"
+                  height="400"
+                  loading="lazy"
+                />
+                <div class="works__body">
+                  <h3 class="works__name">Coffee House</h3>
+                  <p class="works__type">Logo and brand identity</p>
+                </div>
+              </li>
+              <li class="works__card">
+                <img
+                  class="works__img"
+                  src="images/works/branding-bakery.svg"
+                  alt="Bakery packaging boxes"
+                  width="600"
+                  height="400"
+                  loading="lazy"
+                />
+                <div class="works__body">
+                  <h3 class="works__name">Bakery Packaging</h3>
+                  <p class="works__type">Packaging design</p>
+                </div>
+              </li>
+              <li class="works__card">
+                <img
+                  class="works__img"
+                  src="images/works/branding-bank.svg"
+                  alt="Set of simple geometric icons"
+                  width="600"
+                  height="400"
+                  loading="lazy"
+                />
+                <div class="works__body">
+                  <h3 class="works__name">Bank Icon Set</h3>
+                  <p class="works__type">Icon system</p>
+                </div>
+              </li>
+            </ul>
+          </div>
+
+          <div class="works__panel" role="tabpanel" id="panel-web" aria-labelledby="tab-web" hidden>
+            <ul class="works__grid">
+              <li class="works__card">
+                <img
+                  class="works__img"
+                  src="images/works/web-studio.svg"
+                  alt="Studio website home page layout"
+                  width="600"
+                  height="400"
+                  loading="lazy"
+                />
+                <div class="works__body">
+                  <h3 class="works__name">Studio Website</h3>
+                  <p class="works__type">Landing page</p>
+                </div>
+              </li>
+              <li class="works__card">
+                <img
+                  class="works__img"
+                  src="images/works/web-delivery.svg"
+                  alt="Delivery app screen on a phone"
+                  width="600"
+                  height="400"
+                  loading="lazy"
+                />
+                <div class="works__body">
+                  <h3 class="works__name">Delivery Service</h3>
+                  <p class="works__type">Mobile app</p>
+                </div>
+              </li>
+              <li class="works__card">
+                <img
+                  class="works__img"
+                  src="images/works/web-dashboard.svg"
+                  alt="Fitness dashboard with charts"
+                  width="600"
+                  height="400"
+                  loading="lazy"
+                />
+                <div class="works__body">
+                  <h3 class="works__name">Fitness Dashboard</h3>
+                  <p class="works__type">Web application</p>
+                </div>
+              </li>
+            </ul>
+          </div>
+
+          <div
+            class="works__panel"
+            role="tabpanel"
+            id="panel-illustration"
+            aria-labelledby="tab-illustration"
+            hidden
+          >
+            <ul class="works__grid">
+              <li class="works__card">
+                <img
+                  class="works__img"
+                  src="images/works/illustration-magazine.svg"
+                  alt="Mountain landscape illustration"
+                  width="600"
+                  height="400"
+                  loading="lazy"
+                />
+                <div class="works__body">
+                  <h3 class="works__name">Magazine Cover</h3>
+                  <p class="works__type">Editorial illustration</p>
+                </div>
+              </li>
+              <li class="works__card">
+                <img
+                  class="works__img"
+                  src="images/works/illustration-festival.svg"
+                  alt="Vinyl record poster artwork"
+                  width="600"
+                  height="400"
+                  loading="lazy"
+                />
+                <div class="works__body">
+                  <h3 class="works__name">Music Festival</h3>
+                  <p class="works__type">Poster</p>
+                </div>
+              </li>
+              <li class="works__card">
+                <img
+                  class="works__img"
+                  src="images/works/illustration-travel.svg"
+                  alt="Sea waves and sun illustration"
+                  width="600"
+                  height="400"
+                  loading="lazy"
+                />
+                <div class="works__body">
+                  <h3 class="works__name">Travel Guide</h3>
+                  <p class="works__type">Book illustration</p>
+                </div>
+              </li>
+            </ul>
+          </div>
+        </div>
+      </section>
+
+      <section id="process" class="workspace section" aria-labelledby="process-title">
+        <div class="container">
+          <h2 class="section__title" id="process-title">How I Work</h2>
 
           <div class="workspace__grid">
-
-            <!-- LEFT: recent works, text only -->
             <aside class="workspace__col workspace__col--left">
               <h3 class="workspace__col-title">Recent Works</h3>
               <ul class="works-list">
-                <li>
+                <li class="works-list__item">
                   <span class="works-list__name">Branding — Coffee House</span>
                   <span class="works-list__type">Branding</span>
                 </li>
-                <li>
+                <li class="works-list__item">
                   <span class="works-list__name">App — Delivery Service</span>
                   <span class="works-list__type">Mobile App</span>
                 </li>
-                <li>
+                <li class="works-list__item">
                   <span class="works-list__name">Web Design — Studio</span>
                   <span class="works-list__type">Website</span>
                 </li>
-                <li>
+                <li class="works-list__item">
                   <span class="works-list__name">Illustration — Magazine</span>
                   <span class="works-list__type">Illustration</span>
                 </li>
               </ul>
             </aside>
 
-            <!-- MAIN: accordion + contact form -->
             <div class="workspace__col workspace__col--main">
               <h3 class="workspace__col-title">Working Process</h3>
 
               <div class="accordion">
                 <details class="accordion__item" open>
-                  <summary>1. Discovery</summary>
+                  <summary class="accordion__summary">1. Discovery</summary>
                   <p class="accordion__panel">
-                    We start with a short call to define goals, audience and
-                    scope so the whole team shares the same picture of the
-                    project before any design work begins.
+                    We start with a short call to define goals, audience and scope so the whole team
+                    shares the same picture of the project before any design work begins.
                   </p>
                 </details>
                 <details class="accordion__item">
-                  <summary>2. Concept</summary>
+                  <summary class="accordion__summary">2. Concept</summary>
                   <p class="accordion__panel">
-                    I sketch several directions and moodboards, then narrow
-                    them down together with you into a single concept worth
-                    developing further.
+                    I sketch several directions and moodboards, then narrow them down together with
+                    you into a single concept worth developing further.
                   </p>
                 </details>
                 <details class="accordion__item">
-                  <summary>3. Design</summary>
+                  <summary class="accordion__summary">3. Design</summary>
                   <p class="accordion__panel">
-                    The chosen concept turns into detailed layouts, a
-                    component library and a clickable prototype ready for
-                    review and feedback.
+                    The chosen concept turns into detailed layouts, a component library and a
+                    clickable prototype ready for review and feedback.
                   </p>
                 </details>
                 <details class="accordion__item">
-                  <summary>4. Delivery</summary>
+                  <summary class="accordion__summary">4. Delivery</summary>
                   <p class="accordion__panel">
-                    Final assets, source files and documentation are handed
-                    over, and I stay in touch to support the launch.
+                    Final assets, source files and documentation are handed over, and I stay in
+                    touch to support the launch.
                   </p>
                 </details>
               </div>
 
-              <h3 class="workspace__col-title">Get in Touch</h3>
+              <h3 class="workspace__col-title workspace__col-title--spaced" id="contacts">
+                Get in Touch
+              </h3>
               <form class="form" action="#" method="post">
                 <div class="form__row">
                   <label for="name" class="form__label">Full Name</label>
-                  <input type="text" id="name" name="name" class="form__input" placeholder="John Smith" required>
+                  <input
+                    type="text"
+                    id="name"
+                    name="name"
+                    class="form__input"
+                    placeholder="John Smith"
+                    autocomplete="name"
+                    required
+                  />
                 </div>
 
                 <div class="form__row">
                   <label for="email" class="form__label">Email Address</label>
-                  <input type="email" id="email" name="email" class="form__input" placeholder="example@mail.com" required>
+                  <input
+                    type="email"
+                    id="email"
+                    name="email"
+                    class="form__input"
+                    placeholder="example@mail.com"
+                    autocomplete="email"
+                    required
+                  />
                 </div>
 
                 <div class="form__row">
                   <label for="phone" class="form__label">Phone Number</label>
                   <div class="form__phone-group">
-                    <select id="phone-code" name="phone_code" class="form__select form__select--code" aria-label="Country code">
+                    <select
+                      id="phone-code"
+                      name="phone_code"
+                      class="form__select form__select--code"
+                      aria-label="Country code"
+                    >
                       <option value="+380" selected>Ukraine (+380)</option>
                       <option value="+1">USA (+1)</option>
                       <option value="+44">United Kingdom (+44)</option>
@@ -256,7 +499,14 @@
                       <option value="+420">Czechia (+420)</option>
                       <option value="+90">Turkey (+90)</option>
                     </select>
-                    <input type="tel" id="phone" name="phone" class="form__input" placeholder="00 000 0000">
+                    <input
+                      type="tel"
+                      id="phone"
+                      name="phone"
+                      class="form__input"
+                      placeholder="00 000 0000"
+                      autocomplete="tel"
+                    />
                   </div>
                 </div>
 
@@ -271,36 +521,105 @@
 
                 <div class="form__row">
                   <label for="message" class="form__label">Project Description</label>
-                  <textarea id="message" name="message" class="form__textarea" rows="4" placeholder="Briefly describe your project"></textarea>
+                  <textarea
+                    id="message"
+                    name="message"
+                    class="form__textarea"
+                    rows="4"
+                    placeholder="Briefly describe your project"
+                  ></textarea>
                 </div>
 
                 <div class="form__row form__row--checkbox">
-                  <input type="checkbox" id="agree" name="agree" required>
-                  <label for="agree" class="form__label">I agree to the processing of my personal data</label>
+                  <input type="checkbox" id="agree" name="agree" class="form__checkbox" required />
+                  <label for="agree" class="form__label"
+                    >I agree to the processing of my personal data</label
+                  >
                 </div>
 
                 <div class="form__actions">
                   <button type="submit" class="form__button form__button--primary">Send</button>
                   <button type="reset" class="form__button form__button--secondary">Reset</button>
                 </div>
+                <p class="form__status" role="status"></p>
               </form>
             </div>
 
             <aside class="workspace__col workspace__col--right">
               <h3 class="sidebar__title">Skills</h3>
               <ul class="sidebar__skills">
-                <li>Branding</li>
-                <li>UI / UX</li>
-                <li>Figma</li>
-                <li>Illustration</li>
-                <li>Prototyping</li>
+                <li class="sidebar__skill">Branding</li>
+                <li class="sidebar__skill">UI / UX</li>
+                <li class="sidebar__skill">Figma</li>
+                <li class="sidebar__skill">Illustration</li>
+                <li class="sidebar__skill">Prototyping</li>
               </ul>
               <blockquote class="sidebar__quote">
-                "Great design is not just what it looks like — it's how it
-                works." A principle I follow in every project.
+                "Great design is not just what it looks like — it's how it works." A principle I
+                follow in every project.
               </blockquote>
             </aside>
+          </div>
+        </div>
+      </section>
 
+      <section id="testimonials" class="testimonials section" aria-labelledby="testimonials-title">
+        <div class="container">
+          <h2 class="section__title" id="testimonials-title">What Clients Say</h2>
+          <p class="section__lead">Feedback from people I have worked with.</p>
+
+          <div
+            class="slider"
+            role="region"
+            aria-roledescription="carousel"
+            aria-label="Client testimonials"
+          >
+            <div class="slider__viewport">
+              <ul class="slider__track">
+                <li class="slider__slide" aria-roledescription="slide" aria-label="1 of 3">
+                  <blockquote class="slider__quote">
+                    "Ostap turned a vague idea into a brand our customers recognise at a glance. The
+                    process was clear from the first call to the final files."
+                  </blockquote>
+                  <p class="slider__author">Maria K.</p>
+                  <p class="slider__role">Owner, coffee house</p>
+                </li>
+                <li class="slider__slide" aria-roledescription="slide" aria-label="2 of 3">
+                  <blockquote class="slider__quote">
+                    "The new app screens tested better with our couriers than anything we had
+                    before. Deadlines were met every single week."
+                  </blockquote>
+                  <p class="slider__author">Andrii P.</p>
+                  <p class="slider__role">Product manager, delivery service</p>
+                </li>
+                <li class="slider__slide" aria-roledescription="slide" aria-label="3 of 3">
+                  <blockquote class="slider__quote">
+                    "Our cover illustration became the most shared issue of the year. Easy to work
+                    with and full of ideas."
+                  </blockquote>
+                  <p class="slider__author">Olena S.</p>
+                  <p class="slider__role">Art director, magazine</p>
+                </li>
+              </ul>
+            </div>
+
+            <button
+              class="slider__arrow slider__arrow--prev"
+              type="button"
+              aria-label="Previous testimonial"
+            >
+              ←
+            </button>
+            <button
+              class="slider__arrow slider__arrow--next"
+              type="button"
+              aria-label="Next testimonial"
+            >
+              →
+            </button>
+            <div class="slider__controls">
+              <div class="slider__dots"></div>
+            </div>
           </div>
         </div>
       </section>
@@ -310,28 +629,52 @@
       <div class="container">
         <div class="footer__grid">
           <div class="footer__col">
-            <h3 class="footer__title">Ostap Ivanenko</h3>
+            <h2 class="footer__title">Ostap Ivanenko</h2>
             <p class="footer__lead">
-              Freelance designer helping brands turn ideas into clear,
-              usable interfaces.
+              Freelance designer helping brands turn ideas into clear, usable interfaces.
             </p>
           </div>
 
           <div class="footer__col">
             <p class="footer__heading">Navigate</p>
             <ul class="footer__nav">
-              <li><a href="#about">About</a></li>
-              <li><a href="#workspace">Works</a></li>
-              <li><a href="#workspace">Contacts</a></li>
+              <li><a class="footer__link" href="#about">About</a></li>
+              <li><a class="footer__link" href="#works">Works</a></li>
+              <li><a class="footer__link" href="#process">Process</a></li>
+              <li><a class="footer__link" href="#contacts">Contacts</a></li>
             </ul>
           </div>
 
           <div class="footer__col">
             <p class="footer__heading">Follow</p>
             <ul class="footer__social">
-              <li><a href="#">Behance</a></li>
-              <li><a href="#">Instagram</a></li>
-              <li><a href="#">Telegram</a></li>
+              <li>
+                <a
+                  class="footer__link"
+                  href="https://www.behance.net/"
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  >Behance</a
+                >
+              </li>
+              <li>
+                <a
+                  class="footer__link"
+                  href="https://www.instagram.com/"
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  >Instagram</a
+                >
+              </li>
+              <li>
+                <a
+                  class="footer__link"
+                  href="https://telegram.org/"
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  >Telegram</a
+                >
+              </li>
             </ul>
           </div>
         </div>

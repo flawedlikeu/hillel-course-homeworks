@@ -1,0 +1,33 @@
+@use "../abstracts" as *;
+
+.sidebar {
+  &__title {
+    margin-bottom: 12px;
+  }
+
+  &__skills {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 8px;
+    margin-bottom: 28px;
+  }
+
+  &__skill {
+    padding: 6px 14px;
+    border: 1px solid rgba($color-primary, 0.25);
+    border-radius: 20px;
+    font-size: 0.875rem;
+    letter-spacing: $letter-spacing-body;
+    background-color: $color-white;
+  }
+
+  &__quote {
+    margin: 0;
+    padding: 16px 18px;
+    border-left: 3px solid $color-primary;
+    font-style: italic;
+    color: $color-text-muted;
+    background-color: $color-white;
+    line-height: $line-height-base;
+  }
+}

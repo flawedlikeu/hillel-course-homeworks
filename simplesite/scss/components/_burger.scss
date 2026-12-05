@@ -1,0 +1,59 @@
+@use "../abstracts" as *;
+
+.burger {
+  position: relative;
+  display: none;
+  width: 44px;
+  height: 44px;
+  margin-right: -10px;
+  padding: 0;
+  border: 0;
+  background: transparent;
+  cursor: pointer;
+
+  @include focus-ring(0);
+
+  // Only shown when JS is running, so the menu stays usable without it
+  .js & {
+    @include tablet-down {
+      display: block;
+    }
+  }
+
+  &__line {
+    position: absolute;
+    left: 10px;
+    width: 24px;
+    height: 2px;
+    background-color: $color-primary;
+    transition:
+      transform $transition,
+      opacity $transition;
+
+    &:nth-child(1) {
+      top: 14px;
+    }
+
+    &:nth-child(2) {
+      top: 21px;
+    }
+
+    &:nth-child(3) {
+      top: 28px;
+    }
+  }
+
+  &[aria-expanded="true"] &__line {
+    &:nth-child(1) {
+      transform: translateY(7px) rotate(45deg);
+    }
+
+    &:nth-child(2) {
+      opacity: 0;
+    }
+
+    &:nth-child(3) {
+      transform: translateY(-7px) rotate(-45deg);
+    }
+  }
+}

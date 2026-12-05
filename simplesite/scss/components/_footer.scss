@@ -4,12 +4,66 @@
   padding-top: $footer-padding-top;
   padding-bottom: $footer-padding-bottom;
   color: $color-white;
-  background-color: $color-primary;
+  background-color: $color-primary-dark;
+
+  &__grid {
+    display: flex;
+    flex-wrap: wrap;
+    align-items: flex-start;
+    justify-content: space-between;
+    gap: 24px;
+    margin-bottom: 28px;
+
+    @include mobile-down {
+      flex-direction: column;
+      gap: 28px;
+    }
+  }
 
   &__title {
     margin-bottom: $footer-title-margin-bottom;
+    font-size: 1.5rem;
     letter-spacing: $letter-spacing-body;
     font-weight: $font-weight-regular;
+  }
+
+  &__lead {
+    max-width: 260px;
+    color: $color-footer-text;
+    letter-spacing: $letter-spacing-body;
+    line-height: $line-height-footer;
+  }
+
+  &__heading {
+    margin-bottom: 14px;
+    color: $color-footer-text;
+    @include caps(0.875rem);
+  }
+
+  &__nav {
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+  }
+
+  &__social {
+    display: flex;
+    gap: 16px;
+  }
+
+  &__link {
+    color: $color-footer-text;
+    transition: opacity $transition;
+
+    &:hover,
+    &:focus-visible {
+      opacity: 0.75;
+    }
+  }
+
+  &__bottom {
+    padding-top: 24px;
+    border-top: 1px solid rgba($color-footer-text, 0.2);
   }
 
   &__copyright {
