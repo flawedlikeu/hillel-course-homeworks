@@ -13,7 +13,7 @@ A small React app built with Vite that loads data from a server with **axios** i
 
 ## Demo
 
-**Live demo:** https://YOUR-DEPLOYMENT-URL
+**Live demo:** https://react-axios-task-ecru.vercel.app
 
 ## Getting started
 

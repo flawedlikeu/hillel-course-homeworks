@@ -12,7 +12,7 @@ Each counter lets you pick a step (×1, ×5, ×10), increment, decrement and res
 
 ## Demo
 
-**Live demo:** https://YOUR-DEPLOYMENT-URL
+**Live demo:** https://react-state-task-indol.vercel.app
 
 ## Getting started
 

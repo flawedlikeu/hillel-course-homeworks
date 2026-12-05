@@ -12,7 +12,7 @@ A small React app built with Vite that shows two reusable functional components 
 
 ## Demo
 
-**Live demo:** https://YOUR-DEPLOYMENT-URL
+**Live demo:** https://react-components-task-navy.vercel.app
 
 ## Getting started
 
