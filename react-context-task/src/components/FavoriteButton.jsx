@@ -6,8 +6,12 @@ function FavoriteButton() {
   const isFavorite = favoriteIds.includes(selectedUserId)
 
   return (
-    <button className="button" type="button" onClick={() => toggleFavorite(selectedUserId)}>
-      {isFavorite ? '★ Remove from favorites' : '☆ Add to favorites'}
+    <button
+      className={isFavorite ? 'button button--on' : 'button'}
+      type="button"
+      onClick={() => toggleFavorite(selectedUserId)}
+    >
+      {isFavorite ? '★ Starred' : '☆ Star'}
     </button>
   )
 }

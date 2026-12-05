@@ -9,18 +9,12 @@ function UserStats() {
 
   return (
     <dl className="stats">
-      <div>
-        <dt>City</dt>
-        <dd>{user.city}</dd>
-      </div>
-      <div>
-        <dt>Projects</dt>
-        <dd>{user.projects}</dd>
-      </div>
-      <div>
-        <dt>Theme</dt>
-        <dd>{theme}</dd>
-      </div>
+      <dt>City</dt>
+      <dd>{user.city}</dd>
+      <dt>Projects</dt>
+      <dd>{user.projects}</dd>
+      <dt>Theme</dt>
+      <dd>{theme}</dd>
     </dl>
   )
 }

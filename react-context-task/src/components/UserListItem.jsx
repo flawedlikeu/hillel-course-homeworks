@@ -13,17 +13,16 @@ function UserListItem({ userId }) {
   return (
     <li>
       <button
-        className={isSelected ? 'user-item user-item--selected' : 'user-item'}
+        className={isSelected ? 'user-row user-row--selected' : 'user-row'}
         type="button"
         onClick={() => selectUser(userId)}
         aria-pressed={isSelected}
       >
-        <span className="avatar">{user.avatar}</span>
-        <span className="user-item__text">
-          <span className="user-item__name">
-            {user.name} {isFavorite && <span className="star">★</span>}
-          </span>
-          <span className="user-item__role">{user.role}</span>
+        <span className="user-row__num">{String(userId).padStart(2, '0')}</span>
+        <span className="user-row__name">{user.name}</span>
+        <span className="user-row__role">{user.role}</span>
+        <span className="user-row__star" aria-label={isFavorite ? 'starred' : undefined}>
+          {isFavorite ? '★' : ''}
         </span>
       </button>
     </li>

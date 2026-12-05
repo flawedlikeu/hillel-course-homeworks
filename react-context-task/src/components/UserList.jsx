@@ -6,13 +6,13 @@ function UserList() {
   const { users } = useContext(AppContext)
 
   return (
-    <section className="card">
-      <h2>Users</h2>
-      <ul className="user-list">
+    <section className="panel">
+      <h2 className="panel__label">People</h2>
+      <ol className="user-list">
         {users.map(({ id }) => (
           <UserListItem key={id} userId={id} />
         ))}
-      </ul>
+      </ol>
     </section>
   )
 }

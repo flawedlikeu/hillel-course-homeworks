@@ -9,16 +9,16 @@ function UserProfile() {
 
   if (!user) {
     return (
-      <section className="card">
-        <p>Select a user to see the profile.</p>
+      <section className="panel">
+        <p>Select someone from the list.</p>
       </section>
     )
   }
 
   return (
-    <section className="card profile">
-      <span className="avatar avatar--large">{user.avatar}</span>
-      <h2>{user.name}</h2>
+    <section className="panel profile">
+      <h2 className="panel__label">Profile</h2>
+      <p className="profile__name">{user.name}</p>
       <p className="profile__role">{user.role}</p>
       <UserStats />
       <FavoriteButton />

@@ -11,8 +11,8 @@ The context holds a list of users, the selected user, the user's favorites and t
 ## What it shows
 
 - Click a user in the list → the profile on the right changes.
-- **Add to favorites** in the profile → a ★ appears next to the user in the list and the counter in the header goes up.
-- **Switch to dark / light** in the header → the whole page changes theme, and the profile's stats show the current theme.
+- **Star** in the profile → a ★ appears next to the person in the list and the "starred" count in the header goes up.
+- **Dark mode / Light mode** in the header → the whole page changes theme, and the profile shows the current theme.
 
 These three parts of the page never talk to each other directly. They all read the same context.
 
@@ -27,7 +27,7 @@ These three parts of the page never talk to each other directly. They all read t
 ```
 App
 └── AppProvider                 ← provides the context
-    ├── Header                  (level 1) users count, favorites count
+    ├── Header                  (level 1) people count, starred count
     │   └── ThemeToggle         (level 2) theme, toggleTheme
     └── Dashboard               (level 1) no context, no props, just layout
         ├── UserList            (level 2) users

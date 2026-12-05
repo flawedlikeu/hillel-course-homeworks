@@ -8,9 +8,9 @@ function Header() {
   return (
     <header className="header">
       <div>
-        <p className="header__title">Team Directory</p>
+        <h1 className="header__title">Team Directory</h1>
         <p className="header__meta">
-          {users.length} people · ★ {favoriteIds.length} favorites
+          {users.length} people, {favoriteIds.length} starred
         </p>
       </div>
       <ThemeToggle />
