@@ -1,0 +1,74 @@
+<!doctype html>
+<html lang="uk">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Порівняння — Основи CSS</title>
+    <link rel="stylesheet" href="../css/style.css" />
+  </head>
+  <body>
+    <header class="header">
+      <div class="container">
+        <nav class="nav" aria-label="Сторінки завдання">
+          <ul class="nav__list">
+            <li class="nav__item"><a class="nav__link" href="../index.html">Головна</a></li>
+            <li class="nav__item">
+              <a class="nav__link" href="block-inline.html">Блокові та інлайнові</a>
+            </li>
+            <li class="nav__item"><a class="nav__link" href="no-styles.html">Без стилів</a></li>
+            <li class="nav__item"><a class="nav__link" href="normalize.html">normalize.css</a></li>
+            <li class="nav__item"><a class="nav__link" href="reset.html">reset.css</a></li>
+            <li class="nav__item">
+              <a class="nav__link nav__link--active" href="compare.html" aria-current="page"
+                >Порівняння</a
+              >
+            </li>
+            <li class="nav__item">
+              <a class="nav__link" href="display.html">display і box-sizing</a>
+            </li>
+            <li class="nav__item"><a class="nav__link" href="float.html">float і clear</a></li>
+            <li class="nav__item"><a class="nav__link" href="overflow.html">overflow</a></li>
+            <li class="nav__item"><a class="nav__link" href="position.html">position</a></li>
+          </ul>
+        </nav>
+      </div>
+    </header>
+    <main class="main">
+      <div class="container">
+        <h1 class="page-title">Порівняння: без стилів, normalize.css, reset.css</h1>
+        <p class="lead">
+          Три сторінки з однаковою розміткою, відкриті поруч. Ліворуч — стилі браузера за
+          замовчуванням, посередині — з normalize.css, праворуч — з reset.css. Найпомітніша різниця
+          — у коді, полях форми та відступі навколо сторінки (normalize.css) і в заголовках, списках
+          та відступах (reset.css).
+        </p>
+        <div class="compare">
+          <figure class="compare__item">
+            <figcaption class="compare__caption">Без стилів</figcaption>
+            <iframe
+              class="compare__frame"
+              src="no-styles.html#sample"
+              title="Сторінка без стилів"
+            ></iframe>
+          </figure>
+          <figure class="compare__item">
+            <figcaption class="compare__caption">normalize.css</figcaption>
+            <iframe
+              class="compare__frame"
+              src="normalize.html#sample"
+              title="Сторінка з normalize.css"
+            ></iframe>
+          </figure>
+          <figure class="compare__item">
+            <figcaption class="compare__caption">reset.css</figcaption>
+            <iframe
+              class="compare__frame"
+              src="reset.html#sample"
+              title="Сторінка з reset.css"
+            ></iframe>
+          </figure>
+        </div>
+      </div>
+    </main>
+  </body>
+</html>

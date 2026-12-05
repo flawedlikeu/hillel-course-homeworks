@@ -15,6 +15,7 @@
           <li><a href="no-styles.html">Без стилів</a></li>
           <li><a href="normalize.html">normalize.css</a></li>
           <li><a href="reset.html" aria-current="page">reset.css</a></li>
+          <li><a href="compare.html">Порівняння</a></li>
           <li><a href="display.html">display і box-sizing</a></li>
           <li><a href="float.html">float і clear</a></li>
           <li><a href="overflow.html">overflow</a></li>
@@ -30,7 +31,8 @@
         Заголовки стали такого самого розміру й товщини, як звичайний текст, strong більше не
         жирний, em не курсивний, а H2O і x2 написані в один рядок без зміщення індексів. У списків
         зникли маркери й відступи, цитата втратила зсув, рядки стали тісними, бо line-height
-        дорівнює 1. Посилання при цьому залишилися синіми й підкресленими, а поле вводу й кнопка не
+        дорівнює 1. Код у code, kbd і pre втратив моноширинний шрифт і виглядає як звичайний текст.
+        Посилання при цьому залишилися синіми й підкресленими, а поле вводу, кнопка й список не
         змінилися — reset.css їх не чіпає. Висновок: reset.css стирає майже всі стилі браузера, щоб
         розробник задавав усе сам з нуля, тоді як normalize.css зберігає корисні стилі й лише
         вирівнює їх.
@@ -53,6 +55,13 @@
           <li>Другий пункт</li>
         </ol>
         <blockquote>Цитата: блок з відступами за замовчуванням.</blockquote>
+        <p>
+          Інлайновий код <code>display: block</code> і клавіші <kbd>Ctrl</kbd> + <kbd>C</kbd> у
+          тексті.
+        </p>
+        <pre>
+pre: блок коду
+з моноширинним шрифтом</pre>
         <hr />
         <table>
           <caption>
@@ -72,6 +81,21 @@
             <label for="sample-input">Поле вводу</label>
             <input id="sample-input" type="text" value="текст" />
             <button type="button">Кнопка</button>
+          </p>
+          <p>
+            <label for="sample-select">Список</label>
+            <select id="sample-select">
+              <option>Варіант 1</option>
+              <option>Варіант 2</option>
+            </select>
+          </p>
+          <p>
+            <label for="sample-textarea">Текстова область</label><br /><textarea
+              id="sample-textarea"
+              rows="2"
+              cols="30"
+            >
+Текст у textarea</textarea>
           </p>
         </form>
       </section>
