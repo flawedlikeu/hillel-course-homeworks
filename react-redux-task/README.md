@@ -4,7 +4,7 @@ The [Team Directory from the Context API task](../react-context-task) migrated f
 
 ## Demo
 
-**Live demo:** https://YOUR-DEPLOYMENT-URL
+**Live demo:** https://react-redux-task-seven.vercel.app
 
 ## What it does
 
