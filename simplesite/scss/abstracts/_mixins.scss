@@ -1,7 +1,5 @@
 @use "variables" as *;
 
-// Media queries
-
 @mixin tablet-down {
   @media (max-width: $breakpoint-tablet) {
     @content;
@@ -25,8 +23,6 @@
     @content;
   }
 }
-
-// Helpers
 
 @mixin flex-center {
   display: flex;
@@ -78,7 +74,6 @@
   text-transform: uppercase;
 }
 
-// Buttons: one base, color variants passed in
 @mixin button($bg: $color-primary, $color: $color-white, $border: $color-primary) {
   @include flex-center;
   @include caps;

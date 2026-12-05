@@ -1,6 +1,5 @@
 @use "../abstracts" as *;
 
-// The burger is a <label> for the hidden .navbar__toggle checkbox
 .burger {
   position: relative;
   display: none;
@@ -37,7 +36,6 @@
   }
 }
 
-// Checked state: the three lines turn into a cross
 .navbar__toggle:checked ~ .header__bar .burger__line {
   &:nth-child(1) {
     transform: translateY(7px) rotate(45deg);
@@ -52,7 +50,6 @@
   }
 }
 
-// The checkbox is visually hidden, so its keyboard focus is shown on the burger
 .navbar__toggle:focus-visible ~ .header__bar .burger {
   outline: 2px solid $color-primary;
   outline-offset: 0;

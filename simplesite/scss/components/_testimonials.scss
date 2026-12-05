@@ -71,7 +71,6 @@ $slides-count: 3;
     cursor: pointer;
   }
 
-  // Each arrow group has one label per slide; only the one for the current slide is shown
   &__arrow {
     display: none;
     width: 48px;
@@ -88,7 +87,6 @@ $slides-count: 3;
     }
   }
 
-  // Radio N checked -> move the track, highlight dot N, show the arrows for slide N
   @for $i from 1 through $slides-count {
     &__radio:nth-of-type(#{$i}):checked {
       ~ .slider__viewport .slider__track {

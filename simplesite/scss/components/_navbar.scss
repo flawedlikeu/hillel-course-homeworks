@@ -13,7 +13,6 @@
     gap: $gap-base;
     margin-left: -0.76em;
 
-    // Small screens: hidden until the burger checkbox is checked
     @include tablet-down {
       display: none;
       flex-direction: column;
@@ -63,7 +62,6 @@
     }
   }
 
-  // Desktop dropdown, opened on hover and on keyboard focus
   &__submenu {
     position: absolute;
     top: 100%;
@@ -82,7 +80,6 @@
       transform $transition,
       visibility $transition;
 
-    // Inside the mobile menu the submenus are simply listed under their item
     @include tablet-down {
       position: static;
       min-width: 0;
