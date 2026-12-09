@@ -4,7 +4,7 @@ The [Team Directory from the Redux Toolkit task](../react-redux-task) refactored
 
 ## Demo
 
-**Live demo:** https://YOUR-DEPLOYMENT-URL
+**Live demo:** https://react-redux-async-task.vercel.app
 
 ## What it does
 
