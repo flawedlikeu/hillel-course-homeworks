@@ -1,0 +1,116 @@
+:root {
+  --paper: #f7f4ec;
+  --ink: #1f1d18;
+  --muted: #6f6a5f;
+  --rule: #d8d2c3;
+  --mark: #2c4f86;
+  --error: #a3341f;
+
+  --serif: 'Iowan Old Style', 'Palatino Linotype', Palatino, Georgia, serif;
+  --sans: -apple-system, 'Helvetica Neue', Helvetica, Arial, sans-serif;
+
+  font: 15px/1.5 var(--sans);
+  color: var(--ink);
+  background: var(--paper);
+}
+
+*,
+*::before,
+*::after {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+}
+
+.app {
+  max-width: 560px;
+  margin: 0 auto;
+  padding: 48px 24px;
+}
+
+.app__title {
+  margin: 0;
+  font-family: var(--serif);
+  font-size: 2.25rem;
+  font-weight: 400;
+}
+
+.app__lead {
+  margin: 4px 0 24px;
+  padding-bottom: 16px;
+  border-bottom: 2px solid var(--ink);
+  color: var(--muted);
+}
+
+.profile__name {
+  margin: 0;
+  font-family: var(--serif);
+  font-size: 1.75rem;
+  font-weight: 400;
+}
+
+.profile__username {
+  margin: 2px 0 20px;
+  font-family: var(--serif);
+  font-style: italic;
+  color: var(--muted);
+}
+
+.profile__details {
+  display: grid;
+  grid-template-columns: auto 1fr;
+  margin: 0;
+  border-top: 1px solid var(--rule);
+}
+
+.profile__details dt,
+.profile__details dd {
+  padding: 8px 0;
+  border-bottom: 1px solid var(--rule);
+}
+
+.profile__details dt {
+  padding-right: 24px;
+  color: var(--muted);
+}
+
+.profile__details dd {
+  margin: 0;
+  text-align: right;
+  overflow-wrap: anywhere;
+}
+
+.profile__details a {
+  color: var(--mark);
+}
+
+.profile__state {
+  margin: 0;
+  padding: 16px 0;
+  color: var(--muted);
+}
+
+.profile__state--error {
+  color: var(--error);
+}
+
+.profile__state--error p {
+  margin: 0 0 12px;
+}
+
+.button {
+  padding: 8px 18px;
+  border: 1px solid var(--ink);
+  border-radius: 2px;
+  font: inherit;
+  color: var(--paper);
+  background: var(--ink);
+  cursor: pointer;
+}
+
+.button:hover {
+  border-color: var(--mark);
+  background: var(--mark);
+}
