@@ -1,0 +1,58 @@
+export const LEVELS = ['Beginner', 'Intermediate', 'Advanced']
+
+export const workshops = [
+  {
+    id: 'html-css',
+    title: 'HTML & CSS from zero',
+    level: 'Beginner',
+    description: 'Semantic markup, the box model and your first styled page, built step by step.',
+    hours: 6,
+    seatsLeft: 8,
+    price: 900,
+  },
+  {
+    id: 'responsive',
+    title: 'Responsive layout with Grid',
+    level: 'Beginner',
+    description: 'Flexbox and CSS Grid, media queries and a layout that works from phone to desktop.',
+    hours: 4,
+    seatsLeft: 3,
+    price: 700,
+  },
+  {
+    id: 'javascript',
+    title: 'JavaScript fundamentals',
+    level: 'Intermediate',
+    description: 'Functions, arrays, objects, the DOM and events, with small tasks after every topic.',
+    hours: 8,
+    seatsLeft: 12,
+    price: 1200,
+  },
+  {
+    id: 'react',
+    title: 'React from scratch',
+    level: 'Intermediate',
+    description: 'Components, props, state and effects while building a small app together.',
+    hours: 8,
+    seatsLeft: 0,
+    price: 1400,
+  },
+  {
+    id: 'redux',
+    title: 'State management with Redux Toolkit',
+    level: 'Advanced',
+    description: 'Slices, selectors and async thunks, and when a store is worth adding at all.',
+    hours: 6,
+    seatsLeft: 5,
+    price: 1300,
+  },
+  {
+    id: 'a11y',
+    title: 'Accessibility in practice',
+    level: 'Advanced',
+    description: 'Keyboard navigation, ARIA, contrast and testing a page with a screen reader.',
+    hours: 4,
+    seatsLeft: 10,
+    price: 800,
+  },
+]
