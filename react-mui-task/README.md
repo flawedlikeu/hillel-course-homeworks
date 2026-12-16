@@ -4,7 +4,7 @@ A one-page catalog of weekend frontend workshops built with React, Vite and **Ma
 
 ## Demo
 
-**Live demo:** https://YOUR-DEPLOYMENT-URL
+**Live demo:** https://react-mui-task-teal.vercel.app
 
 ## What it does
 
