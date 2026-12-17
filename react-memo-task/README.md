@@ -2,7 +2,7 @@
 
 A React + Vite app that shows what `useMemo`, `useCallback` and `React.memo` change in practice. The page has two copies of the same product list (500 products, each with a deliberately slow "score"). The left panel has no memoization, the right one uses all three tools. Live counters above each list show how many times the panel rendered, how many times the slow calculation ran, how long it took and how many rows were rendered.
 
-Demo: YOUR-DEPLOYMENT-URL
+Demo: https://react-memo-task.vercel.app
 
 ## How to see the difference
 
