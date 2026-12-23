@@ -2,7 +2,7 @@
 
 A personal expense tracker for the current month, built with React and Vite. You add expenses, watch the monthly limit, see spending by category, and the page hides your numbers when you step away. The project shows how specialized libraries solve concrete tasks in a React app.
 
-Demo: YOUR-DEPLOYMENT-URL
+Demo: https://react-libraries-task.vercel.app
 
 ## Libraries and what they do here
 
